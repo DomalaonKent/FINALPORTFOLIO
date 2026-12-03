@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Designs — Kent John C. Domalaon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .designs-page-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding: 48px 0;
+    }
+    .design-page-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+    .design-page-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+      border-color: var(--text-muted);
+    }
+    .design-page-card-img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+    }
+    .design-page-card-info { padding: 14px 16px 18px; }
+    .design-page-card-title { font-size: 0.925rem; font-weight: 600; margin-bottom: 4px; }
+    .design-page-card-sub { font-size: 0.775rem; color: var(--text-muted); }
+    @media (max-width: 768px) { .designs-page-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 480px) { .designs-page-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">KJD.</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="designs.html" class="active">Designs</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="theme-btn" onclick="toggleTheme()">
+    <span class="theme-icon">🌙</span>
+    <span class="theme-label">Dark</span>
+  </button>
+</nav>
+
+<div class="container">
+
+  <div class="page-hero fade-up">
+    <p class="section-label">Design Work</p>
+    <h1 class="page-title">UI/UX Designs</h1>
+    <p class="page-desc">A collection of UI/UX design projects crafted in Figma — spanning enterprise systems, mobile apps, dashboards, and conceptual work.</p>
+  </div>
+
+  <div class="designs-page-grid fade-up">
+
+    <a href="design-r5-intranet.html" class="design-page-card">
+      <img class="design-page-card-img" src="images/summarycards/r5v.png" alt="R5 V2 Intranet" />
+      <div class="design-page-card-info">
+        <p class="design-page-card-title">R5 V2 Intranet</p>
+        <p class="design-page-card-sub">Enterprise · Figma</p>
+      </div>
+    </a>
+
+    <a href="design-alphatera.html" class="design-page-card">
+      <img class="design-page-card-img" src="images/summarycards/alphacs.png" alt="Alphatera Construction Supply" />
+      <div class="design-page-card-info">
+        <p class="design-page-card-title">Alphatera Construction Supply</p>
+        <p class="design-page-card-sub">B2B Platform · Figma</p>
+      </div>
+    </a>
+
+    <a href="design-vetconnect.html" class="design-page-card">
+      <img class="design-page-card-img" src="images/summarycards/vetconnect.png" alt="VetConnect" />
+      <div class="design-page-card-info">
+        <p class="design-page-card-title">VetConnect</p>
+        <p class="design-page-card-sub">Mobile App · Figma</p>
+      </div>
+    </a>
+
+    <a href="design-lipstick.html" class="design-page-card">
+      <img class="design-page-card-img" src="images/summarycards/lipstickkkkk.png" alt="Lipstick" />
+      <div class="design-page-card-info">
+        <p class="design-page-card-title">Lipstick</p>
+        <p class="design-page-card-sub">E-Commerce · Figma</p>
+      </div>
+    </a>
+
+    <a href="design-tracking-system.html" class="design-page-card">
+      <img class="design-page-card-img" src="images/summarycards/tracking.png" alt="Tracking System" />
+      <div class="design-page-card-info">
+        <p class="design-page-card-title">Tracking System</p>
+        <p class="design-page-card-sub">Operations · Figma</p>
+      </div>
+    </a>
+
+    <a href="design-barbershop.html" class="design-page-card">
+      <img class="design-page-card-img" src="images/summarycards/barbershoppp.png" alt="Barbershop App" />
+      <div class="design-page-card-info">
+        <p class="design-page-card-title">Barbershop App</p>
+        <p class="design-page-card-sub">Mobile App · Figma</p>
+      </div>
+    </a>
+
+    <a href="design-explore-dashboard.html" class="design-page-card">
+      <img class="design-page-card-img" src="images/preview (41).webp" alt="Explore Dashboard" />
+      <div class="design-page-card-info">
+        <p class="design-page-card-title">Explore Dashboard</p>
+        <p class="design-page-card-sub">Analytics · Figma</p>
+      </div>
+    </a>
+
+    <a href="design-smilecare.html" class="design-page-card">
+      <img class="design-page-card-img" src="images/summarycards/smileeeecare.png" alt="SmileCare" />
+      <div class="design-page-card-info">
+        <p class="design-page-card-title">SmileCare</p>
+        <p class="design-page-card-sub">Dental Care App · Figma</p>
+      </div>
+    </a>
+
+    <a href="design-lto.html" class="design-page-card">
+      <img class="design-page-card-img" src="images/summarycards/ltooooooo.png" alt="LTO" />
+      <div class="design-page-card-info">
+        <p class="design-page-card-title">LTO</p>
+        <p class="design-page-card-sub">Government Platform · Figma</p>
+      </div>
+    </a>
+
+    <a href="design-skyline.html" class="design-page-card">
+      <img class="design-page-card-img" src="images/summarycards/skyline.png" alt="Skyline Residences" />
+      <div class="design-page-card-info">
+        <p class="design-page-card-title">Skyline Residences</p>
+        <p class="design-page-card-sub">Real Estate · Figma</p>
+      </div>
+    </a>
+
+    <a href="design-aquavon.html" class="design-page-card">
+      <img class="design-page-card-img" src="images/summarycards/aquavon.png" alt="AQUAVON" />
+      <div class="design-page-card-info">
+        <p class="design-page-card-title">AQUAVON</p>
+        <p class="design-page-card-sub">Water Refilling Station · Figma</p>
+      </div>
+    </a>
+
+  </div>
+</div>
+
+<footer>© 2026 Kent John C. Domalaon. All rights reserved.</footer>
+
+<script>
+  const saved = localStorage.getItem('theme') || 'light';
+  document.documentElement.setAttribute('data-theme', saved);
+  updateThemeBtn(saved);
+  function toggleTheme() {
+    const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+    updateThemeBtn(next);
+  }
+  function updateThemeBtn(theme) {
+    document.querySelector('.theme-icon').textContent = theme === 'dark' ? '☀️' : '🌙';
+    document.querySelector('.theme-label').textContent = theme === 'dark' ? 'Light' : 'Dark';
+  }
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
