@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aquavon — Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="aquavon.css">
+</head>
+<body>
+<canvas id="constellation-canvas"></canvas>
+
+<nav>
+  <a href="../../index.html" class="nav-logo">KJD.</a>
+  <ul class="nav-links">
+    <li><a href="../../index.html">Home</a></li>
+    <li><a href="../../about.html">About</a></li>
+    <li><a href="../designs.html">Designs</a></li>
+    <li><a href="../../PROJECTPAGES/projects.html">Projects</a></li>
+    <li><a href="../../contact.html">Contact</a></li>
+  </ul>
+  <a href="../designs.html" class="nav-back">← Back to Designs</a>
+</nav>
+
+<!-- HERO -->
+<header id="hero">
+  <div class="hero-top">
+    <div>
+      <p class="eyebrow">Case Study · Personal Project · Aquavon</p>
+      <h1 class="hero-title"><span>Aquavon</span><br>Water Refilling<br>Station</h1>
+      <p class="hero-desc">A full-stack management system for a water refilling station: a Flutter customer app, an Angular admin dashboard, and a FastAPI + PostgreSQL backend that keeps orders, inventory, drivers, and payments in one place.</p>
+    </div>
+    <div class="hero-img">
+      <img src="../../images/UIDESIGNFIGMA/AQUAVON/hero.png" alt="Aquavon admin dashboard design">
+    </div>
+  </div>
+  <dl class="hero-meta">
+    <div><dt>Role</dt><dd>UI/UX Designer<br>Full-Stack Developer</dd></div>
+    <div><dt>Type</dt><dd>Personal concept project<br>Mobile app + web dashboard</dd></div>
+    <div><dt>Stack</dt><dd>Flutter · Angular<br>FastAPI · PostgreSQL</dd></div>
+    <div><dt>Focus</dt><dd>Data-dense dashboard<br>Operations workflow</dd></div>
+  </dl>
+</header>
+
+<!-- 01 OVERVIEW -->
+<section class="section" id="overview">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">01</span><span class="sec-name">Overview</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Project Overview</h2>
+      <p class="lead"><strong>Aquavon</strong> replaces the paper logbook, text-message dispatch, and handwritten inventory of a Philippine water refilling station with one connected system for customers, staff, and drivers.</p>
+      <dl class="dl">
+        <div class="dl-row"><dt>Role</dt><dd>UI/UX Designer and Full-Stack Developer: research, Figma design and prototype, Flutter app, Angular dashboard, FastAPI backend, and PostgreSQL schema.</dd></div>
+        <div class="dl-row"><dt>Scope</dt><dd>A login screen plus the admin dashboard modules: Dashboard, Orders, Customers, Transactions, Inventory, Driver &amp; Commission, and Settings.</dd></div>
+        <div class="dl-row"><dt>Deliverables</dt><dd>Wireframes, high-fidelity UI in Figma, a design system, and the built dashboard.</dd></div>
+        <div class="dl-row"><dt>Goal</dt><dd>One shared system where customers order from their phone, owners see the whole station live, and drivers know their deliveries and commission without texting.</dd></div>
+      </dl>
+      <p class="stack-line"><b>Platform</b>Mobile + Web<i>/</i><b>Stack</b>Flutter · Angular · FastAPI · PostgreSQL<i>/</i><b>Tool</b>Figma<i>/</i><b>Duration</b>2024–2025</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 CHALLENGE -->
+<section class="section" id="challenge">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">02</span><span class="sec-name">Challenge</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">The Challenge</h2>
+      <p class="quote">How might we build one system that lets customers order from their phone, gives owners live visibility into orders and inventory, and keeps drivers informed, all without manual paperwork?</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">A</span><h3 class="item-title">Three users, one system</h3><p class="item-desc">Customers, staff, and drivers each use the system differently, but every screen reads from the same data.</p></div>
+        <div class="item"><span class="item-num">B</span><h3 class="item-title">Busy, non-technical staff</h3><p class="item-desc">Station staff need to find what they want in one tap, not learn a complicated tool.</p></div>
+        <div class="item"><span class="item-num">C</span><h3 class="item-title">Seven modules, one pattern</h3><p class="item-desc">Orders, stock, drivers, payments, and settings needed to feel like a single product.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 PROBLEM -->
+<section class="section" id="problem">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">03</span><span class="sec-name">The Problem</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Understanding the Problem</h2>
+      <p class="lead">Refilling stations handle dozens of deliveries and walk-ins daily, almost entirely on paper. <strong>Nothing connected the customer, the dispatcher, and the driver in real time.</strong> Six gaps became design requirements.</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">No Digital Ordering</h3><p class="item-desc">Customers ordered by text or walk-in only, with no way to place, track, or reorder without calling the station.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Manual Inventory</h3><p class="item-desc">Container counts, gallon stock, and refill volumes lived in handwritten logs, invisible to the owner when away.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">No Driver Coordination</h3><p class="item-desc">Dispatchers assigned deliveries by text, with no route visibility, status updates, or proof of delivery.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">Scattered Payments</h3><p class="item-desc">Records were split across paper receipts, GCash screenshots, and the cashier's memory, so reconciliation was guesswork.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">No Customer History</h3><p class="item-desc">Repeat customers could not view past orders, reorder quickly, or check their container balance.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">No Settings Control</h3><p class="item-desc">Pricing, delivery zones, and business hours were changed by hand and passed on through the cashier.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 UX RESEARCH -->
+<section class="section" id="research">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">04</span><span class="sec-name">UX Research</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">UX Research</h2>
+      <p class="lead">Research focused on the real daily workflow of a water station: the paper-and-text-message reality, not the idealized version.</p>
+
+      <div class="cols cols-2" style="margin-top:48px">
+        <div class="item"><span class="item-num">METHOD 01</span><h3 class="item-title">Workflow observation</h3><p class="item-desc">Mapped the order-to-delivery flow as it happens today, from the customer's call through dispatch to the driver returning containers, to find every manual handoff.</p></div>
+        <div class="item"><span class="item-num">METHOD 02</span><h3 class="item-title">Pain point interviews</h3><p class="item-desc">Talked with customers, station staff, and drivers to find where the process breaks down or causes delays.</p></div>
+        <div class="item"><span class="item-num">METHOD 03</span><h3 class="item-title">System architecture planning</h3><p class="item-desc">Planned the three layers (Flutter app, Angular dashboard, FastAPI backend) for real-time sync and resilience on poor connections.</p></div>
+        <div class="item"><span class="item-num">KEY INSIGHT</span><h3 class="item-title">The problem was visibility</h3><p class="item-desc">The station already produced all the information it needed. It just lived in three separate heads instead of one shared system.</p></div>
+      </div>
+
+      <h3 class="sub-title">Who we designed for</h3>
+      <div class="cols cols-3" style="margin-top:0">
+        <div class="persona">
+          <div class="persona-role">Customer · Flutter app</div>
+          <h4 class="persona-name">Maria Dela Cruz</h4>
+          <p class="persona-meta">34 · Household customer · Moderate tech</p>
+          <p class="persona-desc">Orders 5–10 gallons a week and wants to stop calling the station every time.</p>
+          <ul class="plain-list">
+            <li>Calls go unanswered during busy hours</li>
+            <li>No way to track if her order is on the way</li>
+            <li>Loses track of how many containers she has out</li>
+          </ul>
+        </div>
+        <div class="persona">
+          <div class="persona-role">Owner / Admin · Dashboard</div>
+          <h4 class="persona-name">Jun Reyes</h4>
+          <p class="persona-meta">47 · Business owner · Low-moderate tech</p>
+          <p class="persona-desc">Runs two stations and wants to see everything happening without being there.</p>
+          <ul class="plain-list">
+            <li>Cannot see live orders or stock remotely</li>
+            <li>Daily reconciliation takes about 2 hours</li>
+            <li>Price changes must be told to each staff member</li>
+          </ul>
+        </div>
+        <div class="persona">
+          <div class="persona-role">Driver</div>
+          <h4 class="persona-name">Rodel Santos</h4>
+          <p class="persona-meta">28 · Station driver · High mobile literacy</p>
+          <p class="persona-desc">Does 8–12 deliveries a day and wants his route and commission without texting back and forth.</p>
+          <ul class="plain-list">
+            <li>Assignment texts arrive late or unclear</li>
+            <li>No easy way to confirm a delivery</li>
+            <li>Commission is calculated manually each payday</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">What testing with station staff revealed</h3>
+      <div class="cols cols-2" style="margin-top:0">
+        <div>
+          <h4 class="list-head">Issues found</h4>
+          <ul class="plain-list">
+            <li>Staff were confused by orders split across two tabs (New and History)</li>
+            <li>Commission was not visible enough when assigning a driver</li>
+            <li>Settings felt overwhelming without grouping</li>
+            <li>No feedback after assigning a driver</li>
+            <li>The inventory adjustment reason was easy to skip</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="list-head">Improvements made</h4>
+          <ul class="plain-list">
+            <li>Merged order views into tabs inside one Orders page</li>
+            <li>Added a commission preview inside the driver assignment step</li>
+            <li>Grouped settings into clear sections with headers</li>
+            <li>Added a success toast and row highlight after assigning a driver</li>
+            <li>Made the adjustment reason required, with a dropdown of common reasons</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 SOLUTION -->
+<section class="section" id="solution">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">05</span><span class="sec-name">The Solution</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">The Solution</h2>
+      <p class="lead">Six features, each answering a broken part of the old workflow, organized into modules that share one layout.</p>
+      <div class="cols cols-2">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Unified Order Management</h3><p class="item-desc">App orders and walk-in or phone orders land in one filterable orders table with live status.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Live Inventory</h3><p class="item-desc">Container and gallon stock update on every dispatched order, with low-stock alerts the owner can see from anywhere.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">Driver &amp; Commission Tracking</h3><p class="item-desc">Dispatchers assign deliveries in the dashboard and commission is calculated per delivery automatically.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">Transaction Records</h3><p class="item-desc">Every completed delivery logs a payment with method, amount, driver, and time, replacing receipts and screenshots.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Configurable Settings</h3><p class="item-desc">Owners update pricing, delivery zones, hours, and user roles without touching code.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Real-Time Backend</h3><p class="item-desc">FastAPI and PostgreSQL keep the app and dashboard in sync, so status changes show up on both right away.</p></div>
+      </div>
+
+      <h3 class="sub-title">Seven modules, one pattern</h3>
+      <p class="sub-note">Every module uses the same layout: page title, summary cards, filters, then a data table or panel. Staff learn it once and use it everywhere.</p>
+      <div class="cols cols-4" style="margin-top:0">
+        <div class="item"><span class="item-num">MODULE 01</span><h4 class="item-title">Dashboard</h4><p class="item-desc">Sales overview, orders status, empty gallon inventory, driver commission, and recent orders.</p></div>
+        <div class="item"><span class="item-num">MODULE 02</span><h4 class="item-title">Orders</h4><p class="item-desc">Filterable order list, new order form, and order history.</p></div>
+        <div class="item"><span class="item-num">MODULE 03</span><h4 class="item-title">Customers</h4><p class="item-desc">Customer list, balances, and top customers.</p></div>
+        <div class="item"><span class="item-num">MODULE 04</span><h4 class="item-title">Transactions</h4><p class="item-desc">Transaction log with type and payment method summaries.</p></div>
+        <div class="item"><span class="item-num">MODULE 05</span><h4 class="item-title">Inventory</h4><p class="item-desc">Gallon stock, usage breakdown, and branch inventory.</p></div>
+        <div class="item"><span class="item-num">MODULE 06</span><h4 class="item-title">Driver &amp; Commission</h4><p class="item-desc">Driver details, assignments, and commission totals.</p></div>
+        <div class="item"><span class="item-num">MODULE 07</span><h4 class="item-title">Settings</h4><p class="item-desc">Preferences, users, notifications, and security.</p></div>
+      </div>
+
+      <h3 class="sub-title">The order lifecycle</h3>
+      <p class="sub-note">How one water delivery moves through the system, from customer tap to delivered container.</p>
+      <div class="cols cols-3" style="margin-top:0">
+        <div class="item"><span class="item-num">STEP 01</span><h4 class="item-title">Customer places order</h4><p class="item-desc">Picks product and quantity in the Flutter app. The order is created in PostgreSQL through FastAPI.</p></div>
+        <div class="item"><span class="item-num">STEP 02</span><h4 class="item-title">Admin reviews it</h4><p class="item-desc">The order appears instantly in the Orders table, ready to confirm or flag.</p></div>
+        <div class="item"><span class="item-num">STEP 03</span><h4 class="item-title">Driver is assigned</h4><p class="item-desc">Admin assigns an available driver and commission is calculated from route settings.</p></div>
+        <div class="item"><span class="item-num">STEP 04</span><h4 class="item-title">Inventory updates</h4><p class="item-desc">Dispatched gallons and containers are deducted from the live stock count.</p></div>
+        <div class="item"><span class="item-num">STEP 05</span><h4 class="item-title">Customer tracks it</h4><p class="item-desc">Status moves from Pending to Dispatched to Delivered in the customer's app.</p></div>
+        <div class="item"><span class="item-num">STEP 06</span><h4 class="item-title">Transaction is logged</h4><p class="item-desc">On delivery, payment method, amount, driver, and timestamp are recorded automatically.</p></div>
+      </div>
+
+      <h3 class="sub-title">Before and after</h3>
+      <div class="ba">
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">Orders came in by phone or text and were written in a paper logbook, with no shared visibility or status tracking.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">All orders, from the app or entered manually, appear in one table with real-time status synced to the customer app.</p></div>
+        </div>
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">Inventory was tracked in a notebook, and stock levels were known only to whoever was at the station.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">Inventory updates on every dispatched order. Owners see live counts and low-stock alerts from anywhere.</p></div>
+        </div>
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">Drivers were assigned by text, and commission was worked out manually at the end of each pay period.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">Dispatchers assign deliveries in the dashboard and commission is calculated per delivery, with no end-of-period math.</p></div>
+        </div>
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">Payments were split across receipts, GCash screenshots, and the cashier's memory, so reconciliation took hours.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">Every completed delivery logs a transaction, and owners pull totals from the Transactions module in seconds.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 DESIGN SYSTEM -->
+<section class="section" id="design-system">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">06</span><span class="sec-name">Design System</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Design System</h2>
+      <p class="lead">A data-first visual language that keeps the login and every module consistent.</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Water-Themed Identity</h3><p class="item-desc">The station's water imagery frames the app, with clean white cards on top so data stays readable.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Data-First Layout</h3><p class="item-desc">Every module shows the most important number first (orders, stock, commission) before any detail.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">Sidebar Navigation</h3><p class="item-desc">A persistent left sidebar with a red active state keeps every module one tap away.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">Color-Coded Stats</h3><p class="item-desc">Summary cards use distinct icon colors, so staff recognize each metric without reading the label.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Status Badges</h3><p class="item-desc">Pending, Dispatched, Delivered, and Cancelled keep the same color in every table.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Table-Centric Modules</h3><p class="item-desc">Each module centers on a filterable table with inline actions, matching how staff think about their work.</p></div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">Typography · Inter</div>
+        <div>
+          <div class="type-row"><span class="type-size-label">H1 · 48px Bold</span><span style="font-size:1.6rem;font-weight:900;letter-spacing:-.03em;">AQUAVON</span></div>
+          <div class="type-row"><span class="type-size-label">H2 · 32px Bold</span><span style="font-size:1.25rem;font-weight:800;">Management System</span></div>
+          <div class="type-row"><span class="type-size-label">H3 · 24px SemiBold</span><span style="font-size:1rem;font-weight:700;">Orders — New Order</span></div>
+          <div class="type-row"><span class="type-size-label">Body · 16px</span><span style="font-size:.9rem;color:var(--ink-light);">Track deliveries, inventory, and driver commissions in real time.</span></div>
+          <div class="type-row"><span class="type-size-label">Caption · 12px</span><span style="font-size:.78rem;color:var(--ink-light);">Order #00142 · Aug 24, 2025 · ₱85.00</span></div>
+          <div class="type-row"><span class="type-size-label">Button · 14px</span><span style="font-size:.85rem;font-weight:700;">Assign Driver</span></div>
+        </div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">Color Palette</div>
+        <div class="swatches">
+          <div><div class="swatch-color" style="background:#0A1628"></div><div class="swatch-name">Navy</div><div class="swatch-hex">#0A1628</div></div>
+          <div><div class="swatch-color" style="background:#4078D8"></div><div class="swatch-name">Primary</div><div class="swatch-hex">#4078D8</div></div>
+          <div><div class="swatch-color" style="background:#3868B8"></div><div class="swatch-name">Deep Blue</div><div class="swatch-hex">#3868B8</div></div>
+          <div><div class="swatch-color" style="background:#DC3325"></div><div class="swatch-name">Active</div><div class="swatch-hex">#DC3325</div></div>
+          <div><div class="swatch-color" style="background:#E8A038"></div><div class="swatch-name">Pending</div><div class="swatch-hex">#E8A038</div></div>
+          <div><div class="swatch-color" style="background:#6030C8"></div><div class="swatch-name">Commission</div><div class="swatch-hex">#6030C8</div></div>
+          <div><div class="swatch-color" style="background:#3FC97A"></div><div class="swatch-name">Success</div><div class="swatch-hex">#3FC97A</div></div>
+          <div><div class="swatch-color" style="background:#FFFFFF;border:1px solid #e0e0e0"></div><div class="swatch-name">Surface</div><div class="swatch-hex">#FFFFFF</div></div>
+        </div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">UI Components</div>
+        <div class="comp-row">
+          <div style="padding:10px 24px;background:#4078D8;color:#fff;font-weight:600">+ New Order</div>
+          <div style="padding:10px 24px;border:1.5px solid #4078D8;color:#4078D8;font-weight:600">View Details</div>
+          <div style="padding:10px 24px;background:#DC3325;color:#fff;font-weight:600">Orders</div>
+          <div style="padding:6px 14px;background:rgba(63,201,122,.16);color:#1f8f55;font-size:.8rem;font-weight:700;border-radius:6px">Delivered</div>
+          <div style="padding:6px 14px;background:rgba(64,120,216,.14);color:#2f5fb8;font-size:.8rem;font-weight:700;border-radius:6px">Dispatched</div>
+          <div style="padding:6px 14px;background:rgba(232,160,56,.2);color:#a8690d;font-size:.8rem;font-weight:700;border-radius:6px">Pending</div>
+          <div style="padding:6px 14px;background:rgba(220,51,37,.12);color:#b8281c;font-size:.8rem;font-weight:700;border-radius:6px">Cancelled</div>
+          <div style="width:100%;max-width:280px;padding:10px 2px;border-radius:0;border-bottom:1.5px solid var(--line-strong);color:var(--ink-light)">Search orders…</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 PROCESS -->
+<section class="section wide" id="process">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">07</span><span class="sec-name">Process</span></aside>
+    <div>
+      <div class="rv">
+        <h2 class="sec-title">From Wireframe to Final Design</h2>
+        <p class="lead">The structure was locked in at the wireframe stage. Each later stage added visual detail without changing the layout. Click any screen to enlarge.</p>
+      </div>
+<div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 01</span><h3 class="stage-title">Wireframe</h3><p class="stage-desc">Layout and hierarchy only: sidebar, stat cards, filters, and tables for each screen.</p></div>
+        <div class="stage-row"><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Login%20(Wireframe).png" aria-label="Enlarge Login"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Login%20(Wireframe).png" alt="Login wireframe" loading="lazy"></button><span class="thumb-name">Login</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Dashboard%20(Wireframe).png" aria-label="Enlarge Dashboard"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Dashboard%20(Wireframe).png" alt="Dashboard wireframe" loading="lazy"></button><span class="thumb-name">Dashboard</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Orders%20(Wireframe).png" aria-label="Enlarge Orders"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Orders%20(Wireframe).png" alt="Orders wireframe" loading="lazy"></button><span class="thumb-name">Orders</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20New%20Order%20Modal%20(Wireframe).png" aria-label="Enlarge New Order"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20New%20Order%20Modal%20(Wireframe).png" alt="New Order wireframe" loading="lazy"></button><span class="thumb-name">New Order</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Inventory%20(Wireframe).png" aria-label="Enlarge Inventory"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Inventory%20(Wireframe).png" alt="Inventory wireframe" loading="lazy"></button><span class="thumb-name">Inventory</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Driver%20%26%20Commission%20(Wireframe).png" aria-label="Enlarge Driver &amp; Commission"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Driver%20%26%20Commission%20(Wireframe).png" alt="Driver &amp; Commission wireframe" loading="lazy"></button><span class="thumb-name">Driver &amp; Commission</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Transactions%20(Wireframe).png" aria-label="Enlarge Transactions"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Transactions%20(Wireframe).png" alt="Transactions wireframe" loading="lazy"></button><span class="thumb-name">Transactions</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Settings%20(Wireframe).png" aria-label="Enlarge Settings"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Settings%20(Wireframe).png" alt="Settings wireframe" loading="lazy"></button><span class="thumb-name">Settings</span></div></div>
+      </div>
+<div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 02</span><h3 class="stage-title">UI design</h3><p class="stage-desc">The visual language applied in Figma: water-themed background, white data cards, and red active navigation.</p></div>
+        <div class="stage-row"><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Login%20-%20Aquavon%20Styling%20(Refined).png" aria-label="Enlarge Login"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Login%20-%20Aquavon%20Styling%20(Refined).png" alt="Login UI design" loading="lazy"></button><span class="thumb-name">Login</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Management%20System.png" aria-label="Enlarge Dashboard"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Management%20System.png" alt="Dashboard UI design" loading="lazy"></button><span class="thumb-name">Dashboard</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Orders.png" aria-label="Enlarge Orders"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Orders.png" alt="Orders UI design" loading="lazy"></button><span class="thumb-name">Orders</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Order%20New%20Order.png" aria-label="Enlarge New Order"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Order%20New%20Order.png" alt="New Order UI design" loading="lazy"></button><span class="thumb-name">New Order</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Inventory.png" aria-label="Enlarge Inventory"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Inventory.png" alt="Inventory UI design" loading="lazy"></button><span class="thumb-name">Inventory</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Driver%20and%20Commission.png" aria-label="Enlarge Driver &amp; Commission"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Driver%20and%20Commission.png" alt="Driver &amp; Commission UI design" loading="lazy"></button><span class="thumb-name">Driver &amp; Commission</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Transaction.png" aria-label="Enlarge Transactions"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Transaction.png" alt="Transactions UI design" loading="lazy"></button><span class="thumb-name">Transactions</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Settings.png" aria-label="Enlarge Settings"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Settings.png" alt="Settings UI design" loading="lazy"></button><span class="thumb-name">Settings</span></div></div>
+      </div>
+<div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 03</span><h3 class="stage-title">Final design</h3><p class="stage-desc">The final admin dashboard screens, matching the wireframe structure one-to-one.</p></div>
+        <div class="stage-row"><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image3.png" aria-label="Enlarge Login"><img src="../../images/PROJECTSFINAL/AQUAVON/image3.png" alt="Login final design" loading="lazy"></button><span class="thumb-name">Login</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image5.png" aria-label="Enlarge Dashboard"><img src="../../images/PROJECTSFINAL/AQUAVON/image5.png" alt="Dashboard final design" loading="lazy"></button><span class="thumb-name">Dashboard</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image6.png" aria-label="Enlarge Orders"><img src="../../images/PROJECTSFINAL/AQUAVON/image6.png" alt="Orders final design" loading="lazy"></button><span class="thumb-name">Orders</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image1.png" aria-label="Enlarge New Order"><img src="../../images/PROJECTSFINAL/AQUAVON/image1.png" alt="New Order final design" loading="lazy"></button><span class="thumb-name">New Order</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image2.png" aria-label="Enlarge Inventory"><img src="../../images/PROJECTSFINAL/AQUAVON/image2.png" alt="Inventory final design" loading="lazy"></button><span class="thumb-name">Inventory</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image4.png" aria-label="Enlarge Driver &amp; Commission"><img src="../../images/PROJECTSFINAL/AQUAVON/image4.png" alt="Driver &amp; Commission final design" loading="lazy"></button><span class="thumb-name">Driver &amp; Commission</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image10.png" aria-label="Enlarge Transactions"><img src="../../images/PROJECTSFINAL/AQUAVON/image10.png" alt="Transactions final design" loading="lazy"></button><span class="thumb-name">Transactions</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image9.png" aria-label="Enlarge Settings"><img src="../../images/PROJECTSFINAL/AQUAVON/image9.png" alt="Settings final design" loading="lazy"></button><span class="thumb-name">Settings</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <p class="cta-label">Next Project</p>
+  <a href="../designs.html" class="cta-link">See more work →</a>
+  <p class="cta-desc">Explore other case studies and projects in the portfolio.</p>
+</section>
+
+<footer>
+  <p>© 2026 Kent John C. Domalaon · UI/UX Designer &amp; Frontend Developer</p>
+</footer>
+
+<div id="lb" aria-hidden="true"><span>×</span><img alt=""></div>
+<script src="aquavon.js"></script>
+</body>
+</html>

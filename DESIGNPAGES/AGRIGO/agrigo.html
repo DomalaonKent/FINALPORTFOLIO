@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AgriGO — Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="agrigo.css">
+</head>
+<body>
+<canvas id="constellation-canvas"></canvas>
+
+<nav>
+  <a href="../../index.html" class="nav-logo">KJD.</a>
+  <ul class="nav-links">
+    <li><a href="../../index.html">Home</a></li>
+    <li><a href="../../about.html">About</a></li>
+    <li><a href="../designs.html">Designs</a></li>
+    <li><a href="../../PROJECTPAGES/projects.html">Projects</a></li>
+    <li><a href="../../contact.html">Contact</a></li>
+  </ul>
+  <a href="../designs.html" class="nav-back">← Back to Designs</a>
+</nav>
+
+<!-- HERO -->
+<header id="hero">
+  <div class="hero-top">
+    <div>
+      <p class="eyebrow">Case Study · Mobile App · AgriGO</p>
+      <h1 class="hero-title">Agri<span>GO</span><br>Farm-to-Buyer<br>Marketplace</h1>
+      <p class="hero-desc">A bilingual mobile marketplace that connects Filipino farmers directly to buyers, cutting out middlemen, reducing post-harvest losses, and giving farmers fair prices for their produce.</p>
+    </div>
+    <div class="hero-phones">
+      <img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Marketplace%20(Buyer%20Home).png" alt="AgriGO marketplace screen">
+      <img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Farmer%20Dashboard.png" alt="AgriGO farmer dashboard screen">
+      <img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Product%20Detail.png" alt="AgriGO product detail screen">
+    </div>
+  </div>
+  <dl class="hero-meta">
+    <div><dt>Role</dt><dd>UI/UX Designer</dd></div>
+    <div><dt>Type</dt><dd>Mobile marketplace<br>Farmers and buyers</dd></div>
+    <div><dt>Tools</dt><dd>Figma<br>Photoshop</dd></div>
+    <div><dt>Focus</dt><dd>Low digital literacy<br>Filipino / English UI</dd></div>
+  </dl>
+</header>
+
+<!-- 01 OVERVIEW -->
+<section class="section" id="overview">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">01</span><span class="sec-name">Overview</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Project Overview</h2>
+      <p class="lead"><strong>AgriGO</strong> is a bilingual (Filipino/English) mobile marketplace that connects local farmers directly to buyers: chefs, restaurants, sari-sari stores, and households. It removes the middleman layer that typically takes 30–50% of a farmer's income and gives producers a digital storefront for the first time.</p>
+      <dl class="dl">
+        <div class="dl-row"><dt>Role</dt><dd>UI/UX Designer: research, user flows, wireframes, high-fidelity UI, and design system.</dd></div>
+        <div class="dl-row"><dt>Scope</dt><dd>One mobile app with two roles. Buyers browse, order, and track. Farmers post products, manage orders, and see their income.</dd></div>
+        <div class="dl-row"><dt>Deliverables</dt><dd>Wireframes, 60+ high-fidelity screens in Figma, and a design system.</dd></div>
+        <div class="dl-row"><dt>Goal</dt><dd>Give farmers a simple way to sell directly at fair prices, and give buyers a trusted way to buy fresh produce from the source.</dd></div>
+      </dl>
+      <p class="stack-line"><b>Platform</b>Mobile app<i>/</i><b>Tools</b>Figma · Photoshop<i>/</i><b>Language</b>Filipino / English<i>/</i><b>Users</b>Farmers · Buyers</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 CHALLENGE -->
+<section class="section" id="challenge">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">02</span><span class="sec-name">Challenge</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">The Challenge</h2>
+      <p class="quote">Farmers have produce but no direct channel to buyers. Buyers overpay, farmers underearn, and fresh produce rots while waiting for the right trader.</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">A</span><h3 class="item-title">Low digital literacy</h3><p class="item-desc">Many farmers only used their phones for calls and Facebook. Selling had to be possible in a few simple taps.</p></div>
+        <div class="item"><span class="item-num">B</span><h3 class="item-title">Two opposite users</h3><p class="item-desc">Farmers and buyers think differently. One app had to feel native to both without splitting into two products.</p></div>
+        <div class="item"><span class="item-num">C</span><h3 class="item-title">Trust had to be built</h3><p class="item-desc">Farmers burned by traders needed proof that buyers were real and would actually pay.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 PROBLEM -->
+<section class="section" id="problem">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">03</span><span class="sec-name">The Problem</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Understanding the Problem</h2>
+      <p class="lead">The supply chain runs through layers of middlemen, each taking a cut. <strong>Buyers overpay. Farmers underearn. Fresh produce rots waiting for the right connection.</strong> Six problems became design requirements.</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Middlemen Extract Value</h3><p class="item-desc">Traders between farm and buyer take 30–50% of the produce value, leaving farmers with unfair pay for their labor.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">No Digital Storefront</h3><p class="item-desc">Farmers could not list, price, or sell digitally. Every sale was offline, local, and word of mouth.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">Post-Harvest Losses</h3><p class="item-desc">Without a fast channel to buyers, fruits, vegetables, and rice spoil while farmers wait for a trader.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">No Price Transparency</h3><p class="item-desc">Traders control pricing information, which keeps the power imbalance against the producer.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Buyers Lack Direct Access</h3><p class="item-desc">Restaurants, chefs, and households had no direct way to reach farmers or see where food comes from.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Two Different Users</h3><p class="item-desc">Farmers and buyers have opposite mental models, so one app for both needed separate flows.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 UX RESEARCH -->
+<section class="section" id="research">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">04</span><span class="sec-name">UX Research</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">UX Research</h2>
+      <p class="lead">Research showed the problem was not just a missing app. It was about rebuilding trust between farmers who had been exploited by traders and buyers who could not verify where their food came from.</p>
+
+      <div class="cols cols-2" style="margin-top:48px">
+        <div class="item"><span class="item-num">METHOD 01</span><h3 class="item-title">User interviews</h3><p class="item-desc">Spoke with farmers and local buyers about how they buy and sell today. Most farmers had smartphones but used them only for calls and Facebook, never for commerce.</p></div>
+        <div class="item"><span class="item-num">METHOD 02</span><h3 class="item-title">Competitor analysis</h3><p class="item-desc">Reviewed local and regional agri platforms. Most had complex UX, were English-only, and were built for business buyers, not farmers listing their own produce.</p></div>
+        <div class="item"><span class="item-num">KEY INSIGHT</span><h3 class="item-title">The barrier was trust</h3><p class="item-desc">Farmers needed to know buyers were real, verified, and would pay. A Premium tier with verification came from this insight.</p></div>
+        <div class="item"><span class="item-num">DESIGN PRINCIPLE</span><h3 class="item-title">Filipino-first, photo-forward</h3><p class="item-desc">Filipino labels, photo-led listings, and a simple 3-step post flow. One screen at a time, with complexity hidden from the farmer.</p></div>
+      </div>
+
+      <h3 class="sub-title">Who we designed for</h3>
+      <div class="cols cols-2" style="margin-top:0">
+        <div class="persona">
+          <div class="persona-role">Farmer</div>
+          <h4 class="persona-name">Randy Dela Cruz</h4>
+          <p class="persona-meta">50s · Rice and vegetable farmer · Batangas</p>
+          <p class="persona-desc">Limited smartphone experience. Sells through a local trader who pays below market rate and wants a better income but does not know where to start.</p>
+          <ul class="plain-list">
+            <li>Sells to middlemen at about 50% below market value</li>
+            <li>No visibility on what buyers actually pay</li>
+            <li>Produce spoils while waiting for a trader</li>
+            <li>No digital record of sales or income</li>
+          </ul>
+        </div>
+        <div class="persona">
+          <div class="persona-role">Buyer</div>
+          <h4 class="persona-name">Nena Garcia</h4>
+          <p class="persona-meta">Early 40s · Restaurant owner · Metro Manila</p>
+          <p class="persona-desc">Wants fresh, locally sourced produce at fair prices for her kitchen, but buys from suppliers with no transparency on origin or freshness.</p>
+          <ul class="plain-list">
+            <li>No direct connection to farms, relies on distributors</li>
+            <li>Cannot verify freshness or source</li>
+            <li>Overpays because of distributor markups</li>
+            <li>Ordering is manual: calls, group chats, messages</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">What testing revealed</h3>
+      <p class="sub-note">Three rounds of testing with farmers and buyers surfaced issues that a desk review would have missed.</p>
+      <div class="cols cols-2" style="margin-top:0">
+        <div>
+          <h4 class="list-head">Issues found</h4>
+          <ul class="plain-list">
+            <li>Farmers were confused by English labels in the post-product flow</li>
+            <li>Buyers missed the cart icon and did not know items were added</li>
+            <li>"To Receive" and "To Ship" tabs were unclear</li>
+            <li>Profile edit and product edit looked too similar</li>
+            <li>The Premium prompt appeared too early in onboarding</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="list-head">Improvements made</h4>
+          <ul class="plain-list">
+            <li>Switched all farmer-facing labels to Filipino</li>
+            <li>Added a cart count badge and a slide-in confirmation toast</li>
+            <li>Replaced status labels with Filipino and icon pairs</li>
+            <li>Separated product and profile edit with color headers</li>
+            <li>Moved the Premium prompt to after the first listing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 SOLUTION -->
+<section class="section" id="solution">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">05</span><span class="sec-name">The Solution</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">The Solution</h2>
+      <p class="lead">Six features, each answering a broken link in the supply chain, delivered through two separate role experiences.</p>
+      <div class="cols cols-2">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Direct Farmer-to-Buyer Connection</h3><p class="item-desc">Farmers get a digital storefront and buyers purchase straight from the source, with no middleman.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Fair Pricing</h3><p class="item-desc">Farmers set their own prices with visibility on market rates, ending the information gap that favored traders.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">Simple 3-Step Listing</h3><p class="item-desc">Posting a product takes photo, details, then price, with no long forms.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">Filipino-First Interface</h3><p class="item-desc">Core flows use Filipino labels such as "Aking Kita" and "Paraan ng Pagbabayad" so English skills are not a barrier.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Full Order Management</h3><p class="item-desc">Cart, checkout, and order tracking for buyers, with accept, prepare, and ready steps for farmers.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Farmer Income Dashboard</h3><p class="item-desc">Earnings, order history, and product performance in one place, data farmers never had before.</p></div>
+      </div>
+
+      <h3 class="sub-title">Two roles, two home screens</h3>
+      <p class="sub-note">The entry screen splits users by role. Buyers land on the Marketplace and farmers land on the Dashboard, each with their own primary task up front.</p>
+      <div class="cols cols-2" style="margin-top:0">
+        <div>
+          <h4 class="list-head">Buyer flow</h4>
+          <ul class="plain-list">
+            <li>Welcome, then choose the Buyer role</li>
+            <li>Login or sign up, with Filipino/English toggle</li>
+            <li>Marketplace: Gulay, Prutas, Bigas, Iba Pa</li>
+            <li>Product detail with farmer info, price per kilo, and reviews</li>
+            <li>Cart, then checkout with address and payment method</li>
+            <li>Order tracking from To Pay to To Ship to Delivered</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="list-head">Farmer flow</h4>
+          <ul class="plain-list">
+            <li>Welcome, then choose the Farmer role</li>
+            <li>Login or sign up, with an optional Premium upgrade</li>
+            <li>Dashboard with income, listings, and incoming orders</li>
+            <li>Post a product: photo, details, price and stock</li>
+            <li>Manage orders: accept, prepare, mark ready</li>
+            <li>Income and analytics over time</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">Before and after</h3>
+      <div class="ba">
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">All labels were in English. Farmers in testing kept pausing at words like "Post Product," "Inventory," and "Payment Method."</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">Farmer flows use Filipino labels throughout: "Mag-post ng Produkto," "Aking Kita," and "Paraan ng Pagbabayad."</p></div>
+        </div>
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">One home screen served both farmers and buyers, with a single layout trying to meet opposite needs.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">Separate home screens per role. Buyers get the Marketplace and farmers get the Dashboard, with no irrelevant UI on either.</p></div>
+        </div>
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">Product listing was one long form with 8 fields on a single screen. Farmers abandoned it before submitting.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">Listing is now 3 short steps: photo, product name and category, then price and stock.</p></div>
+        </div>
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">A light UI across the whole app showed poor contrast in direct sunlight on mobile.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">Darker card backgrounds and higher text contrast, with key buttons like "Bumili Na" and "Tanggapin" at 4.5:1 minimum.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 DESIGN SYSTEM -->
+<section class="section" id="design-system">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">06</span><span class="sec-name">Design System</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Design System</h2>
+      <p class="lead">A visual foundation rooted in agriculture, trust, and Filipino culture that keeps 60+ screens consistent.</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Nature-Rooted Colors</h3><p class="item-desc">A forest green primary signals freshness and trust, with cream and warm neutrals to keep it approachable.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Photo-Forward Listings</h3><p class="item-desc">Product cards lead with large photography, because buyers trust what they can see.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">Bilingual UI</h3><p class="item-desc">Labels like "Aking Kita," "Mga Produkto," and "Para Bayaran" cut friction for low-English users.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">One-Thumb Friendly</h3><p class="item-desc">Primary actions are bottom-anchored with full-width CTAs for key decisions. No buried menus.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Premium Tier</h3><p class="item-desc">Free and Premium tiers give farmers a growth path, with broadcasts, analytics, and priority visibility.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Consistent Components</h3><p class="item-desc">A reusable card system, icon set, and button hierarchy unify every screen.</p></div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">Typography · Inter</div>
+        <div>
+          <div class="type-row"><span class="type-size-label">H1 · 28px</span><span style="font-size:1.6rem;font-weight:900;letter-spacing:-.02em;">Mga Produkto</span></div>
+          <div class="type-row"><span class="type-size-label">H2 · 24px</span><span style="font-size:1.3rem;font-weight:800;">Aking Dashboard</span></div>
+          <div class="type-row"><span class="type-size-label">H3 · 20px</span><span style="font-size:1.1rem;font-weight:700;">Bagong Order</span></div>
+          <div class="type-row"><span class="type-size-label">Body · 16px</span><span style="font-size:.9rem;color:var(--ink-light);">Sariwang gulay mula sa bukid</span></div>
+          <div class="type-row"><span class="type-size-label">Caption · 12px</span><span style="font-size:.78rem;color:var(--ink-light);">₱45 / kilo · 50kg available</span></div>
+        </div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">Color Palette</div>
+        <div class="swatches">
+          <div><div class="swatch-color" style="background:#2D6A4F"></div><div class="swatch-name">Primary</div><div class="swatch-hex">#2D6A4F</div></div>
+          <div><div class="swatch-color" style="background:#52B788"></div><div class="swatch-name">Green Light</div><div class="swatch-hex">#52B788</div></div>
+          <div><div class="swatch-color" style="background:#D8F3DC"></div><div class="swatch-name">Green Pale</div><div class="swatch-hex">#D8F3DC</div></div>
+          <div><div class="swatch-color" style="background:#F5F0E8;border:1px solid #e0dccf"></div><div class="swatch-name">Background</div><div class="swatch-hex">#F5F0E8</div></div>
+          <div><div class="swatch-color" style="background:#1C1A15"></div><div class="swatch-name">Ink</div><div class="swatch-hex">#1C1A15</div></div>
+          <div><div class="swatch-color" style="background:#FFFFFF;border:1px solid #e0e0e0"></div><div class="swatch-name">Surface</div><div class="swatch-hex">#FFFFFF</div></div>
+          <div><div class="swatch-color" style="background:#E63946"></div><div class="swatch-name">Error</div><div class="swatch-hex">#E63946</div></div>
+          <div><div class="swatch-color" style="background:#F4A261"></div><div class="swatch-name">Warning</div><div class="swatch-hex">#F4A261</div></div>
+        </div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">UI Components</div>
+        <div class="comp-row">
+          <div style="padding:12px 28px;background:#2D6A4F;color:#fff;font-weight:700;border-radius:999px">Bumili Na</div>
+          <div style="padding:10px 26px;border:1.5px solid #2D6A4F;color:#2D6A4F;font-weight:700;border-radius:999px">Mag-message</div>
+          <div style="padding:6px 16px;background:#D8F3DC;color:#2D6A4F;font-size:.8rem;font-weight:700;border-radius:999px">Gulay</div>
+          <div style="padding:6px 16px;background:#D8F3DC;color:#2D6A4F;font-size:.8rem;font-weight:700;border-radius:999px">Prutas</div>
+          <div style="padding:6px 16px;background:#D8F3DC;color:#2D6A4F;font-size:.8rem;font-weight:700;border-radius:999px">Bigas</div>
+          <div style="width:100%;max-width:280px;padding:10px 2px;border-radius:0;border-bottom:1.5px solid var(--line-strong);color:var(--ink-light)">Maghanap ng produkto…</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 PROCESS -->
+<section class="section wide" id="process">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">07</span><span class="sec-name">Process</span></aside>
+    <div>
+      <div class="rv">
+        <h2 class="sec-title">From Wireframe to Final Design</h2>
+        <p class="lead">The structure was locked in at the wireframe stage. The final design added visual detail without changing the layout. Click any screen to enlarge.</p>
+      </div>
+<div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 01</span><h3 class="stage-title">Wireframe</h3><p class="stage-desc">Layout and hierarchy only: role split, navigation, product cards, and order flow for both farmers and buyers.</p></div>
+        <div class="stage-row"><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AGRIGO/AgriGO_%20Welcome%20wireframe.png" aria-label="Enlarge Welcome"><img src="../../images/WIREFRAME/AGRIGO/AgriGO_%20Welcome%20wireframe.png" alt="Welcome wireframe" loading="lazy"></button><span class="thumb-name">Welcome</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AGRIGO/AgriGO_%20Login%20%26%20Sign-up%20(Lo-Fi%20Wireframe).png" aria-label="Enlarge Login &amp; Sign-up"><img src="../../images/WIREFRAME/AGRIGO/AgriGO_%20Login%20%26%20Sign-up%20(Lo-Fi%20Wireframe).png" alt="Login &amp; Sign-up wireframe" loading="lazy"></button><span class="thumb-name">Login &amp; Sign-up</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AGRIGO/AgriGO_%20Marketplace%20(Wireframe%20360x800).png" aria-label="Enlarge Marketplace"><img src="../../images/WIREFRAME/AGRIGO/AgriGO_%20Marketplace%20(Wireframe%20360x800).png" alt="Marketplace wireframe" loading="lazy"></button><span class="thumb-name">Marketplace</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AGRIGO/AgriGO_%20Lahat%20ng%20Produkto%20(Dense%20Wireframe).png" aria-label="Enlarge All Products"><img src="../../images/WIREFRAME/AGRIGO/AgriGO_%20Lahat%20ng%20Produkto%20(Dense%20Wireframe).png" alt="All Products wireframe" loading="lazy"></button><span class="thumb-name">All Products</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AGRIGO/AgriGO_%20Product%20Detail%20(Wireframe%20360x800).png" aria-label="Enlarge Product Detail"><img src="../../images/WIREFRAME/AGRIGO/AgriGO_%20Product%20Detail%20(Wireframe%20360x800).png" alt="Product Detail wireframe" loading="lazy"></button><span class="thumb-name">Product Detail</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AGRIGO/AgriGO_%20My%20Cart%20(Wireframe%20360x800).png" aria-label="Enlarge My Cart"><img src="../../images/WIREFRAME/AGRIGO/AgriGO_%20My%20Cart%20(Wireframe%20360x800).png" alt="My Cart wireframe" loading="lazy"></button><span class="thumb-name">My Cart</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AGRIGO/AgriGO_%20Order%20Status%20(Wireframe%20360x800).png" aria-label="Enlarge Order Status"><img src="../../images/WIREFRAME/AGRIGO/AgriGO_%20Order%20Status%20(Wireframe%20360x800).png" alt="Order Status wireframe" loading="lazy"></button><span class="thumb-name">Order Status</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AGRIGO/AgriGO_%20Buyer%20Profile%20(Wireframe%20360x800).png" aria-label="Enlarge Buyer Profile"><img src="../../images/WIREFRAME/AGRIGO/AgriGO_%20Buyer%20Profile%20(Wireframe%20360x800).png" alt="Buyer Profile wireframe" loading="lazy"></button><span class="thumb-name">Buyer Profile</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AGRIGO/AgriGO_%20Farmer%20Dashboard%20(Wireframe%20360px).png" aria-label="Enlarge Farmer Dashboard"><img src="../../images/WIREFRAME/AGRIGO/AgriGO_%20Farmer%20Dashboard%20(Wireframe%20360px).png" alt="Farmer Dashboard wireframe" loading="lazy"></button><span class="thumb-name">Farmer Dashboard</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AGRIGO/AgriGO_%20Post%20Product%20(Wireframe%20360px).png" aria-label="Enlarge Post Product"><img src="../../images/WIREFRAME/AGRIGO/AgriGO_%20Post%20Product%20(Wireframe%20360px).png" alt="Post Product wireframe" loading="lazy"></button><span class="thumb-name">Post Product</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AGRIGO/AgriGO_%20Order%20Management%20(Wireframe%20360px).png" aria-label="Enlarge Order Management"><img src="../../images/WIREFRAME/AGRIGO/AgriGO_%20Order%20Management%20(Wireframe%20360px).png" alt="Order Management wireframe" loading="lazy"></button><span class="thumb-name">Order Management</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AGRIGO/AgriGO_%20Mga%20Mensahe%20(Wireframe).png" aria-label="Enlarge Messages"><img src="../../images/WIREFRAME/AGRIGO/AgriGO_%20Mga%20Mensahe%20(Wireframe).png" alt="Messages wireframe" loading="lazy"></button><span class="thumb-name">Messages</span></div></div>
+      </div>
+<div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 02</span><h3 class="stage-title">Final design</h3><p class="stage-desc">The final mobile screens in Figma, matching the wireframe structure one-to-one: green identity, photo-forward cards, and Filipino-first labels.</p></div>
+        <div class="stage-row"><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AGRIGO/Welcome%20to%20AgriGO%20(Photo%20Style).png" aria-label="Enlarge Welcome"><img src="../../images/UIDESIGNFIGMA/AGRIGO/Welcome%20to%20AgriGO%20(Photo%20Style).png" alt="Welcome final design" loading="lazy"></button><span class="thumb-name">Welcome</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Login%20%26%20Sign-up.png" aria-label="Enlarge Login &amp; Sign-up"><img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Login%20%26%20Sign-up.png" alt="Login &amp; Sign-up final design" loading="lazy"></button><span class="thumb-name">Login &amp; Sign-up</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Marketplace%20(Buyer%20Home).png" aria-label="Enlarge Marketplace"><img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Marketplace%20(Buyer%20Home).png" alt="Marketplace final design" loading="lazy"></button><span class="thumb-name">Marketplace</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20%20Lahat%20listing.png" aria-label="Enlarge All Products"><img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20%20Lahat%20listing.png" alt="All Products final design" loading="lazy"></button><span class="thumb-name">All Products</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Product%20Detail.png" aria-label="Enlarge Product Detail"><img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Product%20Detail.png" alt="Product Detail final design" loading="lazy"></button><span class="thumb-name">Product Detail</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Aking%20CaRT.png" aria-label="Enlarge My Cart"><img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Aking%20CaRT.png" alt="My Cart final design" loading="lazy"></button><span class="thumb-name">My Cart</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Order%20Status.png" aria-label="Enlarge Order Status"><img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Order%20Status.png" alt="Order Status final design" loading="lazy"></button><span class="thumb-name">Order Status</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Buyer%20Profile%20(Premium).png" aria-label="Enlarge Buyer Profile"><img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Buyer%20Profile%20(Premium).png" alt="Buyer Profile final design" loading="lazy"></button><span class="thumb-name">Buyer Profile</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Farmer%20Dashboard.png" aria-label="Enlarge Farmer Dashboard"><img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Farmer%20Dashboard.png" alt="Farmer Dashboard final design" loading="lazy"></button><span class="thumb-name">Farmer Dashboard</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Post%20Product%20(Refined).png" aria-label="Enlarge Post Product"><img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Post%20Product%20(Refined).png" alt="Post Product final design" loading="lazy"></button><span class="thumb-name">Post Product</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20List%20order.png" aria-label="Enlarge Order Management"><img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20List%20order.png" alt="Order Management final design" loading="lazy"></button><span class="thumb-name">Order Management</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Mga%20Mensahe%20at%20Stocks%20(Refined).png" aria-label="Enlarge Messages"><img src="../../images/UIDESIGNFIGMA/AGRIGO/AgriGO_%20Mga%20Mensahe%20at%20Stocks%20(Refined).png" alt="Messages final design" loading="lazy"></button><span class="thumb-name">Messages</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <p class="cta-label">Next Project</p>
+  <a href="../designs.html" class="cta-link">See more work →</a>
+  <p class="cta-desc">Explore other case studies and projects in the portfolio.</p>
+</section>
+
+<footer>
+  <p>© 2026 Kent John C. Domalaon · UI/UX Designer &amp; Frontend Developer</p>
+</footer>
+
+<div id="lb" aria-hidden="true"><span>×</span><img alt=""></div>
+<script src="agrigo.js"></script>
+</body>
+</html>
