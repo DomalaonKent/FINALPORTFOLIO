@@ -76,9 +76,16 @@
 (function () {
   var root = document.documentElement;
   var btn = document.querySelector('.theme-btn');
+  if (btn && !btn.querySelector('.theme-icon')) {
+    btn.innerHTML = '<span class="theme-icon"></span><span class="theme-label"></span>';
+  }
   function apply(t) {
     root.setAttribute('data-theme', t);
     if (btn) {
+      var icon = btn.querySelector('.theme-icon');
+      var label = btn.querySelector('.theme-label');
+      if (icon) icon.textContent = t === 'dark' ? '☀️' : '🌙';
+      if (label) label.textContent = t === 'dark' ? 'Light' : 'Dark';
     }
   }
   var saved = 'light';
