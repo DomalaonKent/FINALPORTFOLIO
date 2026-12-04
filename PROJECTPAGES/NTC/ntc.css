@@ -200,7 +200,7 @@ nav{transition:background .3s,border-color .3s}
 .thumb.pending{display:flex;align-items:center;justify-content:center;background:transparent;box-shadow:none;border:1.5px dashed var(--line-strong);color:var(--ink-light);font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
 [data-theme="dark"] .thumb.pending{background:transparent;box-shadow:none}
 
-/* HERO — bigger image */
-.hero-top{grid-template-columns:1fr;gap:56px}
-.hero-desc{max-width:620px}
-.hero-img img{width:100%}
+/* HERO IMAGE — same frame as the design pages (LTO / Lipstick) */
+.hero-top{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.hero-img img{aspect-ratio:10/7;object-fit:cover;object-position:left top}
+@media (max-width:900px){.hero-top{grid-template-columns:1fr}}

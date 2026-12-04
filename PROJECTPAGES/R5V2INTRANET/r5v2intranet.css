@@ -174,9 +174,6 @@ footer{position:relative;z-index:1;max-width:1280px;margin:0 auto;padding:28px 8
 }
 
 /* PROJECT PAGE ADDITIONS */
-.hero-top{grid-template-columns:1fr;gap:56px}
-.hero-desc{max-width:620px}
-.hero-img img{width:100%}
 .lead a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px solid currentColor}
 .lead a:hover{opacity:.75}
 .dl-row dd a{color:var(--accent);font-weight:600;text-decoration:none}
@@ -202,3 +199,8 @@ nav{transition:background .3s,border-color .3s}
 [data-theme="dark"] .ba-label.before{color:#d9937a}
 [data-theme="dark"] .ba-label.after{color:#5fc48a}
 @media (max-width:900px){.nav-right{gap:12px}}
+
+/* HERO IMAGE — same frame as the design pages (LTO / Lipstick) */
+.hero-top{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.hero-img img{aspect-ratio:10/7;object-fit:cover;object-position:left top}
+@media (max-width:900px){.hero-top{grid-template-columns:1fr}}
