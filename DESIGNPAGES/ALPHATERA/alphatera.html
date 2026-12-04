@@ -7,6 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="alphatera.css">
+  <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'light')}catch(e){}</script>
 </head>
 <body>
 <canvas id="constellation-canvas"></canvas>
@@ -20,7 +21,10 @@
     <li><a href="../../PROJECTPAGES/projects.html">Projects</a></li>
     <li><a href="../../contact.html">Contact</a></li>
   </ul>
-  <a href="../designs.html" class="nav-back">← Back to Designs</a>
+    <div class="nav-right">
+    <a href="../designs.html" class="nav-back">← Back to Designs</a>
+    <button class="theme-btn" type="button" aria-label="Toggle light and dark mode"><span class="theme-icon">🌙</span><span class="theme-label">Dark</span></button>
+  </div>
 </nav>
 
 <!-- HERO -->

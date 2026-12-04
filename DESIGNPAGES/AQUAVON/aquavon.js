@@ -71,3 +71,24 @@
     els.forEach(function (e) { e.classList.add('in'); });
   }
 })();
+
+// Light / dark mode — shares the "theme" key with the main site
+(function () {
+  var root = document.documentElement;
+  var btn = document.querySelector('.theme-btn');
+  function apply(t) {
+    root.setAttribute('data-theme', t);
+    if (btn) {
+      btn.querySelector('.theme-icon').textContent = t === 'dark' ? '☀️' : '🌙';
+      btn.querySelector('.theme-label').textContent = t === 'dark' ? 'Light' : 'Dark';
+    }
+  }
+  var saved = 'light';
+  try { saved = localStorage.getItem('theme') || 'light'; } catch (e) {}
+  apply(saved);
+  if (btn) btn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
