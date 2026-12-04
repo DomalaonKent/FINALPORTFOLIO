@@ -6,7 +6,7 @@
   <title>Projects — Kent John C. Domalaon</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="../style.css" />
   <style>
     .projects-grid-3 {
       display: grid;
@@ -46,13 +46,13 @@
 <body>
 
 <nav>
-  <a href="index.html" class="nav-logo">KJD.</a>
+  <a href="../index.html" class="nav-logo">KJD.</a>
   <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="designs.html">Designs</a></li>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../about.html">About</a></li>
+    <li><a href="../DESIGNPAGES/designs.html">Designs</a></li>
     <li><a href="projects.html" class="active">Projects</a></li>
-    <li><a href="contact.html">Contact</a></li>
+    <li><a href="../contact.html">Contact</a></li>
   </ul>
   <button class="theme-btn" onclick="toggleTheme()">
     <span class="theme-icon">🌙</span>
@@ -70,36 +70,36 @@
 
   <section class="fade-up">
     <div class="projects-grid-3">
-      <a href="project-r5v2.html" class="project-card">
-        <img class="project-card-img" src="images/summarycards/r5v.png" alt="R5 V2 Intranet System" />
+      <a href="R5V2INTRANET/r5v2intranet.html" class="project-card">
+        <img class="project-card-img" src="../images/summarycards/r5v.png" alt="R5 V2 Intranet System" />
         <div class="project-card-info">
           <p class="project-card-title">R5 V2 Intranet System</p>
           <p class="project-card-sub">Angular + FastAPI · Enterprise</p>
         </div>
       </a>
-      <a href="project-alphatera.html" class="project-card">
-        <img class="project-card-img" src="images/summarycards/alphacs.png" alt="Alphatera Construction Supply" />
+      <a href="ALPHATERA/alphatera.html" class="project-card">
+        <img class="project-card-img" src="../images/summarycards/alphacs.png" alt="Alphatera Construction Supply" />
         <div class="project-card-info">
           <p class="project-card-title">Alphatera Construction Supply</p>
-          <p class="project-card-sub">Angular + CoreUI · Web Platform</p>
+          <p class="project-card-sub">HTML/CSS/JS · Web Platform</p>
         </div>
       </a>
-      <a href="project-ntc.html" class="project-card">
-        <img class="project-card-img" src="images/ntc-1.png" alt="NTC Region V Website" />
+      <a href="NTC/ntc.html" class="project-card">
+        <img class="project-card-img" src="../images/PROJECTSFINAL/NTC/ntc-1.png" alt="NTC Region V Website" />
         <div class="project-card-info">
           <p class="project-card-title">NTC Region V Website</p>
           <p class="project-card-sub">Angular + Tailwind · Government</p>
         </div>
       </a>
-      <a href="project-aquavon.html" class="project-card">
-        <img class="project-card-img" src="images/summarycards/aquavon.png" alt="AQUAVON" />
+      <a href="AQUAVON/aquavon.html" class="project-card">
+        <img class="project-card-img" src="../images/summarycards/aquavon.png" alt="AQUAVON" />
         <div class="project-card-info">
           <p class="project-card-title">AQUAVON</p>
           <p class="project-card-sub">Angular + FastAPI · Water Refilling System</p>
         </div>
       </a>
-      <a href="project-skyline.html" class="project-card">
-        <img class="project-card-img" src="images/summarycards/skyline.png" alt="Skyline Residences" />
+      <a href="REALESTATE/realestate.html" class="project-card">
+        <img class="project-card-img" src="../images/summarycards/skyline.png" alt="Skyline Residences" />
         <div class="project-card-info">
           <p class="project-card-title">Skyline Residences</p>
           <p class="project-card-sub">HTML/CSS/JS · Real Estate Platform</p>
@@ -131,5 +131,6 @@
   }, { threshold: 0.1 });
   document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 </script>
+<script src="../constellation.js"></script>
 </body>
 </html>

@@ -1,0 +1,96 @@
+/* index.css — styles for index.html */
+
+/* ===== Resume button ===== */
+.btn-resume { font-weight: 600; }
+.btn-resume:hover { background: var(--text); color: var(--bg); border-color: var(--text); }
+
+
+/* ===== Tech stack marquee ===== */
+.marquee-wrapper {
+  overflow: hidden;
+  position: relative;
+  margin: 0 -48px;
+  padding: 0;
+}
+.marquee-wrapper::before,
+.marquee-wrapper::after {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 80px;
+  z-index: 2;
+  pointer-events: none;
+}
+.marquee-wrapper::before { left: 0; background: linear-gradient(to right, var(--bg), transparent); }
+.marquee-wrapper::after  { right: 0; background: linear-gradient(to left, var(--bg), transparent); }
+
+.marquee-row { display: flex; gap: 0; margin-bottom: 14px; }
+.marquee-row:last-child { margin-bottom: 0; }
+
+.marquee-track {
+  display: flex;
+  gap: 12px;
+  animation: marquee-scroll 28s linear infinite;
+  width: max-content;
+}
+.marquee-row.reverse .marquee-track {
+  animation-direction: reverse;
+  animation-duration: 32s;
+}
+
+@keyframes marquee-scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-wrapper:hover .marquee-track { animation-play-state: paused; }
+
+.tech-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: border-color 0.2s;
+}
+.tech-pill:hover { border-color: var(--text); }
+.tech-pill img { width: 20px; height: 20px; object-fit: contain; }
+.tech-pill svg { width: 20px; height: 20px; flex-shrink: 0; }
+
+
+/* ===== Gallery auto shuffle ===== */
+.gallery-mosaic {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+.g-frame {
+  position: relative;
+  height: 220px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.g-frame img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.g-frame img.on { opacity: 1; }
+
+@media (max-width: 768px) {
+  .gallery-mosaic { grid-template-columns: repeat(3, 1fr); }
+  .g-frame { height: 150px; }
+  .g-frame:nth-child(n+4) { display: none; }
+}
