@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fleet Tracking System — Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="trackingsys.css">
+  <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'light')}catch(e){}</script>
+</head>
+<body>
+<canvas id="constellation-canvas"></canvas>
+
+<nav>
+  <a href="../../index.html" class="nav-logo">KJD.</a>
+  <ul class="nav-links">
+    <li><a href="../../index.html">Home</a></li>
+    <li><a href="../../about.html">About</a></li>
+    <li><a href="../designs.html">Designs</a></li>
+    <li><a href="../../PROJECTPAGES/projects.html">Projects</a></li>
+    <li><a href="../../contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="../designs.html" class="nav-back">← Back to Designs</a>
+    <button class="theme-btn" type="button" aria-label="Toggle light and dark mode"><span class="theme-icon">🌙</span><span class="theme-label">Dark</span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="hero">
+  <div class="hero-top">
+    <div>
+      <p class="eyebrow">Case Study · Mobile App · Fleet Tracking</p>
+      <h1 class="hero-title">Fleet<br><span>Tracking</span><br>System</h1>
+      <p class="hero-desc">A mobile fleet operations app built around the trip ticket, carrying each trip from request and approval to live tracking and a finished record, for drivers, dispatchers, and mechanics in one system.</p>
+    </div>
+    <div class="hero-phones">
+      <img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/new%20trip%20ticket.png" alt="Trip ticket screen">
+      <img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/Fleet%20Dashboard.png" alt="Fleet dashboard screen">
+      <img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/VEHICLE%20INSPECTION.png" alt="Vehicle inspection screen">
+    </div>
+  </div>
+  <dl class="hero-meta">
+    <div><dt>Role</dt><dd>UI/UX Designer</dd></div>
+    <div><dt>Type</dt><dd>Mobile app<br>Fleet operations</dd></div>
+    <div><dt>Tools</dt><dd>Figma</dd></div>
+    <div><dt>Focus</dt><dd>Trip approval<br>Live tracking</dd></div>
+  </dl>
+</header>
+
+<!-- 01 OVERVIEW -->
+<section class="section" id="overview">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">01</span><span class="sec-name">Overview</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Project Overview</h2>
+      <p class="lead">The <strong>Vehicle Trip Ticket System</strong> replaces paper forms, phone calls, and group chats with one mobile app. A single trip ticket follows each trip from dispatch, to live GPS tracking on the road, to a performance record once the trip closes.</p>
+      <dl class="dl">
+        <div class="dl-row"><dt>Role</dt><dd>UI/UX Designer, working on research, user flows, wireframes, UI design, prototyping, and the design system.</dd></div>
+        <div class="dl-row"><dt>Scope</dt><dd>Three role-based flows in one app: Driver, Dispatcher, and Mechanic, plus shared login, notifications, and profile screens.</dd></div>
+        <div class="dl-row"><dt>Context</dt><dd>Designed during my internship at NTC Region V, where fleet operations ran on paper forms and messaging apps.</dd></div>
+        <div class="dl-row"><dt>Goal</dt><dd>Give every role a shared, real-time view of each trip and shorten the wait between a trip request and its approval.</dd></div>
+      </dl>
+      <p class="stack-line"><b>Platform</b>Mobile<i>/</i><b>Tool</b>Figma<i>/</i><b>Context</b>NTC Region V internship<i>/</i><b>Roles</b>3</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 CHALLENGE -->
+<section class="section" id="challenge">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">02</span><span class="sec-name">Challenge</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">The Challenge</h2>
+      <p class="quote">How might we create one digital system that gives drivers, dispatchers, and mechanics a shared real-time view of every trip, from request to completion, without verbal handoffs or paper records?</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">A</span><h3 class="item-title">Paper and chat handoffs</h3><p class="item-desc">Trips were approved by phone call, group chat, or paper slip, so nothing was recorded in one place.</p></div>
+        <div class="item"><span class="item-num">B</span><h3 class="item-title">No live visibility</h3><p class="item-desc">Dispatchers relied on drivers calling in their location, if they called at all.</p></div>
+        <div class="item"><span class="item-num">C</span><h3 class="item-title">Three different jobs</h3><p class="item-desc">Drivers, dispatchers, and mechanics each need different screens, but share the same trip data.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 THE PROBLEM -->
+<section class="section" id="problem">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">03</span><span class="sec-name">The Problem</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Understanding the Problem</h2>
+      <p class="lead">No single record connected a trip's route, cargo, driver, and status. <strong>Six gaps became design requirements.</strong></p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">No Real-Time Visibility</h3><p class="item-desc">Location was relayed by phone, so dispatchers could not see where vehicles were.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Manual Trip Approvals</h3><p class="item-desc">Drivers waited hours for a verbal approval with no digital step.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">No Maintenance Foresight</h3><p class="item-desc">Mechanics had no view of vehicle usage, so issues were found only when something broke.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">No Accountability Trail</h3><p class="item-desc">There was no record of who approved a trip, what cargo it carried, or when it was delayed.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Fuel Waste and Idle Vehicles</h3><p class="item-desc">Poor coordination led to double-booking and unplanned routes with no data behind them.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Three Isolated Roles</h3><p class="item-desc">Each role worked alone, with no shared source of truth.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 UX RESEARCH -->
+<section class="section" id="research">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">04</span><span class="sec-name">UX Research</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">UX Research</h2>
+      <p class="lead">Research focused on the moment a trip changes hands, from dispatcher to driver to a finished record, and what each side needs to see at that point.</p>
+      <div class="cols cols-2" style="margin-top:48px">
+        <div class="item"><span class="item-num">METHOD 01</span><h3 class="item-title">User interviews</h3><p class="item-desc">Talked to drivers, dispatchers, and mechanics separately to learn what each role actually needed.</p></div>
+        <div class="item"><span class="item-num">METHOD 02</span><h3 class="item-title">User observation</h3><p class="item-desc">Followed a dispatcher through a day to see how trips were assigned and where the process broke down.</p></div>
+        <div class="item"><span class="item-num">METHOD 03</span><h3 class="item-title">Competitor analysis</h3><p class="item-desc">Reviewed fleet tools to decide what must be live (location, ETA, status) and what can sit in a report.</p></div>
+        <div class="item"><span class="item-num">METHOD 04</span><h3 class="item-title">Role mapping</h3><p class="item-desc">Separated the three roles early, because one shared screen could not serve all of them.</p></div>
+      </div>
+      <p class="quote" style="margin-top:56px">The real bottleneck was not GPS. It was the approval flow, where a trip could sit for hours waiting for a dispatcher on a call.</p>
+
+      <h3 class="sub-title">Who we designed for</h3>
+      <div class="cols cols-3" style="margin-top:0">
+        <div class="persona">
+          <div class="persona-role">Driver</div>
+          <h4 class="persona-name">Juan Dela Cruz</h4>
+          <p class="persona-meta">44 · Government driver · Mid tech</p>
+          <p class="persona-desc">Needs to accept trips, log odometer readings, and confirm cargo with as few taps as possible.</p>
+          <ul class="plain-list">
+            <li>Waits hours for verbal trip approval</li>
+            <li>Has no clear record of completed trips</li>
+            <li>Sends fuel requests through group chat</li>
+          </ul>
+        </div>
+        <div class="persona">
+          <div class="persona-role">Dispatcher</div>
+          <h4 class="persona-name">Maria Santos</h4>
+          <p class="persona-meta">32 · Operations dispatcher · High tech</p>
+          <p class="persona-desc">Manages 15+ vehicles a day and needs a live overview without switching tools or making calls.</p>
+          <ul class="plain-list">
+            <li>Has no live view of vehicles</li>
+            <li>Approves trips by phone and chat</li>
+            <li>Builds performance reports by hand in Excel</li>
+          </ul>
+        </div>
+        <div class="persona">
+          <div class="persona-role">Mechanic</div>
+          <h4 class="persona-name">Ben Reyes</h4>
+          <p class="persona-meta">38 · Fleet mechanic · Low tech</p>
+          <p class="persona-desc">Maintains 20+ vehicles and gets no advance notice of upcoming service needs.</p>
+          <ul class="plain-list">
+            <li>Cannot see vehicle mileage or usage</li>
+            <li>Keeps service records on paper</li>
+            <li>Finds problems only after a breakdown</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">What testing revealed</h3>
+      <div class="cols cols-2" style="margin-top:0">
+        <div>
+          <h4 class="list-head">Issues found</h4>
+          <ul class="plain-list">
+            <li>Drivers missed the QR scan step</li>
+            <li>Decline sat too close to Approve, causing accidental taps</li>
+            <li>Mechanics could not find the maintenance log from the dashboard</li>
+            <li>Trip milestones had no clear timestamps</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="list-head">Improvements made</h4>
+          <ul class="plain-list">
+            <li>Made the QR scan button larger and moved it above the fold</li>
+            <li>Gave Decline its own red style and a reason step</li>
+            <li>Added a maintenance shortcut on each vehicle card</li>
+            <li>Added a timestamp to every trip timeline milestone</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 THE SOLUTION -->
+<section class="section" id="solution">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">05</span><span class="sec-name">The Solution</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">The Solution</h2>
+      <p class="lead">Six design decisions, each answering a gap from the research, built around the trip ticket.</p>
+      <div class="cols cols-2">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">One Ticket Per Trip</h3><p class="item-desc">Every trip creates one record: vehicle, route, cargo, approval, driver, and timestamps.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Role-Based Home Screens</h3><p class="item-desc">Each role logs in to its own home screen with only the tools it needs.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">One-Tap Approvals</h3><p class="item-desc">Dispatchers review the full trip, then approve or decline. Declines ask for a reason, which builds the audit trail.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">Live Location</h3><p class="item-desc">A realtime map shows active vehicles, the driver, and the ETA, with a direct call to the driver.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Guided Inspections</h3><p class="item-desc">Mechanics work through brake, fluid, and component checks step by step and report issues in the app.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Reports From Trip Data</h3><p class="item-desc">Fuel use, on-time rate, and efficiency are generated from completed trips instead of Excel.</p></div>
+      </div>
+
+      <h3 class="sub-title">Three roles, one system</h3>
+      <p class="sub-note">Each role sees only what it needs, but all three work from the same trip record.</p>
+      <div class="cols cols-3" style="margin-top:0">
+        <div class="item"><span class="item-num">ROLE 01</span><h4 class="item-title">Driver</h4><p class="item-desc">Trip tickets, trip timeline, odometer log, fuel requests, and trip history.</p></div>
+        <div class="item"><span class="item-num">ROLE 02</span><h4 class="item-title">Dispatcher</h4><p class="item-desc">Fleet dashboard, approvals, ongoing trips, realtime location, analytics, and vehicle lists.</p></div>
+        <div class="item"><span class="item-num">ROLE 03</span><h4 class="item-title">Mechanic</h4><p class="item-desc">Maintenance queue, scheduling, service details, vehicle inspections, and issue reports.</p></div>
+      </div>
+
+      <h3 class="sub-title">Before and after</h3>
+      <div class="ba">
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">One dashboard was planned for all three roles, which made every screen crowded for each user.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">Separate role-based home screens. Drivers see trips, dispatchers see the fleet, and mechanics see maintenance.</p></div>
+        </div>
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">Trip creation was one long form with 10+ fields, and drivers dropped out before finishing.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">A multi-step flow: select a vehicle, then add route and purpose, then cargo and odometer.</p></div>
+        </div>
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">Approve and Decline looked alike and sat side by side, which caused accidental approvals in testing.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">Approve is the clear primary action, and Decline has its own style and asks for a reason.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 DESIGN SYSTEM -->
+<section class="section" id="design-system">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">06</span><span class="sec-name">Design System</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Design System</h2>
+      <p class="lead">A clear, operational visual language that keeps all three role flows consistent.</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Status-First Cards</h3><p class="item-desc">Trip status is the first thing on every card, so users know the state before reading details.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Blue Brand Color</h3><p class="item-desc">One strong blue marks primary actions, active tabs, and key numbers.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">Color-Coded Status</h3><p class="item-desc">Green, amber, and red badges show active, pending, and urgent states at a glance.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">Large Touch Targets</h3><p class="item-desc">Primary buttons are full-width and easy to reach with one thumb.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Light Cards on Soft Blue</h3><p class="item-desc">White cards with soft shadows sit on a pale blue background for easy scanning.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Reusable Components</h3><p class="item-desc">Cards, badges, and buttons repeat across all three roles.</p></div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">Typography</div>
+        <div>
+          <div class="type-row"><span class="type-size-label">H1 · 28px Bold</span><span style="font-size:1.6rem;font-weight:800;letter-spacing:-.03em;">Fleet Dashboard</span></div>
+          <div class="type-row"><span class="type-size-label">H2 · 24px SemiBold</span><span style="font-size:1.25rem;font-weight:700;">Active Trips</span></div>
+          <div class="type-row"><span class="type-size-label">H3 · 20px SemiBold</span><span style="font-size:1rem;font-weight:700;">Trip TT-2024-0005</span></div>
+          <div class="type-row"><span class="type-size-label">Body · 16px</span><span style="font-size:.9rem;color:var(--ink-light);">Destination: DSWD Region V Office</span></div>
+          <div class="type-row"><span class="type-size-label">Caption · 12px</span><span style="font-size:.78rem;color:var(--ink-light);">Departed 08:42 AM · ETA 10:15 AM</span></div>
+          <div class="type-row"><span class="type-size-label">Button · 14px</span><span style="font-size:.85rem;font-weight:700;">Accept Trip</span></div>
+        </div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">Color Palette</div>
+        <div class="swatches">
+          <div><div class="swatch-color" style="background:#0050CC"></div><div class="swatch-name">Blue</div><div class="swatch-hex">#0050CC</div></div>
+          <div><div class="swatch-color" style="background:#003C98"></div><div class="swatch-name">Deep Blue</div><div class="swatch-hex">#003C98</div></div>
+          <div><div class="swatch-color" style="background:#E8F0FE;border:1px solid #e0e0e0"></div><div class="swatch-name">Sky</div><div class="swatch-hex">#E8F0FE</div></div>
+          <div><div class="swatch-color" style="background:#FFFFFF;border:1px solid #e0e0e0"></div><div class="swatch-name">White</div><div class="swatch-hex">#FFFFFF</div></div>
+          <div><div class="swatch-color" style="background:#0F172A"></div><div class="swatch-name">Text</div><div class="swatch-hex">#0F172A</div></div>
+          <div><div class="swatch-color" style="background:#22C55E"></div><div class="swatch-name">Success</div><div class="swatch-hex">#22C55E</div></div>
+          <div><div class="swatch-color" style="background:#F59E0B"></div><div class="swatch-name">Warning</div><div class="swatch-hex">#F59E0B</div></div>
+          <div><div class="swatch-color" style="background:#EF4444"></div><div class="swatch-name">Error</div><div class="swatch-hex">#EF4444</div></div>
+        </div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">UI Components</div>
+        <div class="comp-row">
+          <div style="padding:12px 28px;background:#0050CC;color:#fff;font-weight:700;border-radius:999px">Accept Trip</div>
+          <div style="padding:10px 26px;border:2px solid #EF4444;color:#EF4444;font-weight:700;border-radius:999px">Decline</div>
+          <div style="padding:12px 28px;background:#003C98;color:#fff;font-weight:700;border-radius:999px">View Details</div>
+          <div style="padding:6px 14px;background:rgba(34,197,94,.16);color:#15803D;font-size:.75rem;font-weight:700;border-radius:999px;border:1px solid rgba(34,197,94,.4)">En Route</div>
+          <div style="padding:6px 14px;background:rgba(245,158,11,.16);color:#B45309;font-size:.75rem;font-weight:700;border-radius:999px;border:1px solid rgba(245,158,11,.4)">Pending</div>
+          <div style="width:100%;max-width:280px;padding:10px 2px;border-radius:0;border-bottom:1.5px solid var(--line-strong);color:var(--ink-light)">Search vehicles, drivers…</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 PROCESS -->
+<section class="section wide" id="process">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">07</span><span class="sec-name">Process</span></aside>
+    <div>
+      <div class="rv">
+        <h2 class="sec-title">From Wireframe to Final Design</h2>
+        <p class="lead">The structure was locked in at the wireframe stage. The final design added visual detail and the full set of role screens without changing the layout. Click any screen to enlarge.</p>
+      </div>
+
+      <!-- Stage 01 — Wireframe -->
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 01</span><h3 class="stage-title">Wireframe</h3><p class="stage-desc">Layout and hierarchy only: the role-based login, notifications, profile, and the analytics and maintenance dashboards.</p></div>
+        <div class="stage-row">
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/TRACKINGSYS/Login%20Screen%20%28Wireframe%29.png" aria-label="Enlarge Login"><img src="../../images/WIREFRAME/TRACKINGSYS/Login%20Screen%20%28Wireframe%29.png" alt="Login wireframe" loading="lazy"></button><span class="thumb-name">Login</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/TRACKINGSYS/ANALYTICS.png" aria-label="Enlarge Analytics"><img src="../../images/WIREFRAME/TRACKINGSYS/ANALYTICS.png" alt="Analytics wireframe" loading="lazy"></button><span class="thumb-name">Analytics</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/TRACKINGSYS/MAINTENACE.png" aria-label="Enlarge Maintenance"><img src="../../images/WIREFRAME/TRACKINGSYS/MAINTENACE.png" alt="Maintenance wireframe" loading="lazy"></button><span class="thumb-name">Maintenance</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/TRACKINGSYS/Notifications.png" aria-label="Enlarge Notifications"><img src="../../images/WIREFRAME/TRACKINGSYS/Notifications.png" alt="Notifications wireframe" loading="lazy"></button><span class="thumb-name">Notifications</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/TRACKINGSYS/Profile.png" aria-label="Enlarge Profile"><img src="../../images/WIREFRAME/TRACKINGSYS/Profile.png" alt="Profile wireframe" loading="lazy"></button><span class="thumb-name">Profile</span></div>
+        </div>
+      </div>
+
+      <!-- Stage 02 — Account -->
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 02</span><h3 class="stage-title">Final design: Account</h3><p class="stage-desc">The shared screens every role uses: login, notifications, and profile settings.</p></div>
+        <div class="stage-row">
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/Login%20Screen.png" aria-label="Enlarge Login"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/Login%20Screen.png" alt="Login final design" loading="lazy"></button><span class="thumb-name">Login</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/Notifications.png" aria-label="Enlarge Notifications"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/Notifications.png" alt="Notifications final design" loading="lazy"></button><span class="thumb-name">Notifications</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/Notifications-1.png" aria-label="Enlarge Notifications (full)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/Notifications-1.png" alt="Notifications (full) final design" loading="lazy"></button><span class="thumb-name">Notifications (full)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/important%20notif.png" aria-label="Enlarge Important Alerts"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/important%20notif.png" alt="Important Alerts final design" loading="lazy"></button><span class="thumb-name">Important Alerts</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/unread%20notification.png" aria-label="Enlarge Unread"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/unread%20notification.png" alt="Unread final design" loading="lazy"></button><span class="thumb-name">Unread</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/Profile.png" aria-label="Enlarge Profile"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/Profile.png" alt="Profile final design" loading="lazy"></button><span class="thumb-name">Profile</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/Profile-1.png" aria-label="Enlarge Profile (full)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/Profile-1.png" alt="Profile (full) final design" loading="lazy"></button><span class="thumb-name">Profile (full)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/edit%20profile.png" aria-label="Enlarge Edit Profile"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/edit%20profile.png" alt="Edit Profile final design" loading="lazy"></button><span class="thumb-name">Edit Profile</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/PERSONAL%20INFORMATION.png" aria-label="Enlarge Personal Information"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/PERSONAL%20INFORMATION.png" alt="Personal Information final design" loading="lazy"></button><span class="thumb-name">Personal Information</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/account%20security.png" aria-label="Enlarge Account Security"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/account%20security.png" alt="Account Security final design" loading="lazy"></button><span class="thumb-name">Account Security</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/faq%26support.png" aria-label="Enlarge FAQ and Support"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/faq%26support.png" alt="FAQ and Support final design" loading="lazy"></button><span class="thumb-name">FAQ &amp; Support</span></div>
+        </div>
+      </div>
+
+      <!-- Stage 03 — Driver -->
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 03</span><h3 class="stage-title">Final design: Driver</h3><p class="stage-desc">Trip ticket creation, QR scan, live trip timeline, odometer log, fuel requests, and trip history.</p></div>
+        <div class="stage-row">
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/new%20trip%20ticket.png" aria-label="Enlarge New Trip Ticket"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/new%20trip%20ticket.png" alt="New Trip Ticket final design" loading="lazy"></button><span class="thumb-name">New Trip Ticket</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/new%20trip%20ticket-1.png" aria-label="Enlarge New Trip Ticket (continued)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/new%20trip%20ticket-1.png" alt="New Trip Ticket (continued) final design" loading="lazy"></button><span class="thumb-name">New Trip Ticket (continued)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/vehicle%20selection.png" aria-label="Enlarge Vehicle Selection"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/vehicle%20selection.png" alt="Vehicle Selection final design" loading="lazy"></button><span class="thumb-name">Vehicle Selection</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20ticket.png" aria-label="Enlarge Trip Ticket"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20ticket.png" alt="Trip Ticket final design" loading="lazy"></button><span class="thumb-name">Trip Ticket</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20ticket-1.png" aria-label="Enlarge Trip Ticket (full)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20ticket-1.png" alt="Trip Ticket (full) final design" loading="lazy"></button><span class="thumb-name">Trip Ticket (full)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/Trip%20ticketr%20submitted.png" aria-label="Enlarge Ticket Submitted"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/Trip%20ticketr%20submitted.png" alt="Ticket Submitted final design" loading="lazy"></button><span class="thumb-name">Ticket Submitted</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20timeline.png" aria-label="Enlarge Trip Timeline"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20timeline.png" alt="Trip Timeline final design" loading="lazy"></button><span class="thumb-name">Trip Timeline</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20timeline-1.png" aria-label="Enlarge Trip Timeline (full)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20timeline-1.png" alt="Trip Timeline (full) final design" loading="lazy"></button><span class="thumb-name">Trip Timeline (full)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20activity%20detail.png" aria-label="Enlarge Trip Activity"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20activity%20detail.png" alt="Trip Activity final design" loading="lazy"></button><span class="thumb-name">Trip Activity</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/scan%20qr.png" aria-label="Enlarge Scan QR"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/scan%20qr.png" alt="Scan QR final design" loading="lazy"></button><span class="thumb-name">Scan QR</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/odometer%20verification.png" aria-label="Enlarge Odometer Log"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/odometer%20verification.png" alt="Odometer Log final design" loading="lazy"></button><span class="thumb-name">Odometer Log</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/odometer%20verification-1.png" aria-label="Enlarge Odometer Log (end trip)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/odometer%20verification-1.png" alt="Odometer Log (end trip) final design" loading="lazy"></button><span class="thumb-name">Odometer Log (end trip)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/fuel%20Request.png" aria-label="Enlarge Fuel Request"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/fuel%20Request.png" alt="Fuel Request final design" loading="lazy"></button><span class="thumb-name">Fuel Request</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/fuel%20submitted.png" aria-label="Enlarge Fuel Submitted"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/fuel%20submitted.png" alt="Fuel Submitted final design" loading="lazy"></button><span class="thumb-name">Fuel Submitted</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20history.png" aria-label="Enlarge Trip History"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20history.png" alt="Trip History final design" loading="lazy"></button><span class="thumb-name">Trip History</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/completedf%20trips.png" aria-label="Enlarge Completed Trips"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/completedf%20trips.png" alt="Completed Trips final design" loading="lazy"></button><span class="thumb-name">Completed Trips</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/draft%20trips.png" aria-label="Enlarge Draft Trips"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/draft%20trips.png" alt="Draft Trips final design" loading="lazy"></button><span class="thumb-name">Draft Trips</span></div>
+        </div>
+      </div>
+
+      <!-- Stage 04 — Dispatcher -->
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 04</span><h3 class="stage-title">Final design: Dispatcher</h3><p class="stage-desc">Fleet dashboard, one-tap approvals, realtime location, analytics, and the vehicle registry.</p></div>
+        <div class="stage-row">
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/Fleet%20Dashboard.png" aria-label="Enlarge Fleet Dashboard"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/Fleet%20Dashboard.png" alt="Fleet Dashboard final design" loading="lazy"></button><span class="thumb-name">Fleet Dashboard</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/FOR%20APPROVAL.png" aria-label="Enlarge For Approval"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/FOR%20APPROVAL.png" alt="For Approval final design" loading="lazy"></button><span class="thumb-name">For Approval</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/approve%20trip.png" aria-label="Enlarge Approve Trip"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/approve%20trip.png" alt="Approve Trip final design" loading="lazy"></button><span class="thumb-name">Approve Trip</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/approve%20trip-1.png" aria-label="Enlarge Trip Approved"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/approve%20trip-1.png" alt="Trip Approved final design" loading="lazy"></button><span class="thumb-name">Trip Approved</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/decline%20trip.png" aria-label="Enlarge Decline Trip"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/decline%20trip.png" alt="Decline Trip final design" loading="lazy"></button><span class="thumb-name">Decline Trip</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/review%20docs.png" aria-label="Enlarge Review Documents"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/review%20docs.png" alt="Review Documents final design" loading="lazy"></button><span class="thumb-name">Review Documents</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/ongoing%20trips.png" aria-label="Enlarge Ongoing Trips"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/ongoing%20trips.png" alt="Ongoing Trips final design" loading="lazy"></button><span class="thumb-name">Ongoing Trips</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20details.png" aria-label="Enlarge Trip Details"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/trip%20details.png" alt="Trip Details final design" loading="lazy"></button><span class="thumb-name">Trip Details</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/Trip%20Details_%20TT-2024-0005.png" aria-label="Enlarge Trip Details (TT-2024-0005)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/Trip%20Details_%20TT-2024-0005.png" alt="Trip Details (TT-2024-0005) final design" loading="lazy"></button><span class="thumb-name">Trip Details (TT-2024-0005)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/REALTIME%20LOCATION.png" aria-label="Enlarge Realtime Location"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/REALTIME%20LOCATION.png" alt="Realtime Location final design" loading="lazy"></button><span class="thumb-name">Realtime Location</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/REALTIME%20LOCATION-1.png" aria-label="Enlarge Realtime Location (vehicle)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/REALTIME%20LOCATION-1.png" alt="Realtime Location (vehicle) final design" loading="lazy"></button><span class="thumb-name">Realtime Location (vehicle)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/call%20juan%20dela%20cruz.png" aria-label="Enlarge Call Driver"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/call%20juan%20dela%20cruz.png" alt="Call Driver final design" loading="lazy"></button><span class="thumb-name">Call Driver</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/ANALYTICS.png" aria-label="Enlarge Analytics"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/ANALYTICS.png" alt="Analytics final design" loading="lazy"></button><span class="thumb-name">Analytics</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/ANALYTICS-1.png" aria-label="Enlarge Analytics (full)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/ANALYTICS-1.png" alt="Analytics (full) final design" loading="lazy"></button><span class="thumb-name">Analytics (full)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/EFFICIENCY.png" aria-label="Enlarge Efficiency Insights"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/EFFICIENCY.png" alt="Efficiency Insights final design" loading="lazy"></button><span class="thumb-name">Efficiency Insights</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/Vehicle%20Lists.png" aria-label="Enlarge Vehicle Lists"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/Vehicle%20Lists.png" alt="Vehicle Lists final design" loading="lazy"></button><span class="thumb-name">Vehicle Lists</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/Vehicle%20Lists-1.png" aria-label="Enlarge Vehicle Lists (full)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/Vehicle%20Lists-1.png" alt="Vehicle Lists (full) final design" loading="lazy"></button><span class="thumb-name">Vehicle Lists (full)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/ADD%20NEW%20VEHICLE.png" aria-label="Enlarge Add New Vehicle"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/ADD%20NEW%20VEHICLE.png" alt="Add New Vehicle final design" loading="lazy"></button><span class="thumb-name">Add New Vehicle</span></div>
+        </div>
+      </div>
+
+      <!-- Stage 05 — Mechanic -->
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 05</span><h3 class="stage-title">Final design: Mechanic</h3><p class="stage-desc">Maintenance queue, scheduling, service details, step-by-step inspections, and issue reporting.</p></div>
+        <div class="stage-row">
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/MAINTENACE.png" aria-label="Enlarge Maintenance"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/MAINTENACE.png" alt="Maintenance final design" loading="lazy"></button><span class="thumb-name">Maintenance</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/MAINTENACE-1.png" aria-label="Enlarge Maintenance (full)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/MAINTENACE-1.png" alt="Maintenance (full) final design" loading="lazy"></button><span class="thumb-name">Maintenance (full)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/schedule%20maintenace.png" aria-label="Enlarge Schedule Maintenance"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/schedule%20maintenace.png" alt="Schedule Maintenance final design" loading="lazy"></button><span class="thumb-name">Schedule Maintenance</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/schedule%20confirm.png" aria-label="Enlarge Schedule Confirmed"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/schedule%20confirm.png" alt="Schedule Confirmed final design" loading="lazy"></button><span class="thumb-name">Schedule Confirmed</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/vehicle%20maintenace.png" aria-label="Enlarge Vehicle Maintenance"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/vehicle%20maintenace.png" alt="Vehicle Maintenance final design" loading="lazy"></button><span class="thumb-name">Vehicle Maintenance</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/vehicle%20maintenace-1.png" aria-label="Enlarge Vehicle Maintenance (tasks)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/vehicle%20maintenace-1.png" alt="Vehicle Maintenance (tasks) final design" loading="lazy"></button><span class="thumb-name">Vehicle Maintenance (tasks)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/service%20detail.png" aria-label="Enlarge Service Detail"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/service%20detail.png" alt="Service Detail final design" loading="lazy"></button><span class="thumb-name">Service Detail</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/SERVICE%20DETAIL-1.png" aria-label="Enlarge Service Detail (full)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/SERVICE%20DETAIL-1.png" alt="Service Detail (full) final design" loading="lazy"></button><span class="thumb-name">Service Detail (full)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/VEHICLE%20INSPECTION.png" aria-label="Enlarge Vehicle Inspection"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/VEHICLE%20INSPECTION.png" alt="Vehicle Inspection final design" loading="lazy"></button><span class="thumb-name">Vehicle Inspection</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/VEHICLE%20INSPECTION-1.png" aria-label="Enlarge Vehicle Inspection (full)"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/VEHICLE%20INSPECTION-1.png" alt="Vehicle Inspection (full) final design" loading="lazy"></button><span class="thumb-name">Vehicle Inspection (full)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/caliper%20function.png" aria-label="Enlarge Caliper Function"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/caliper%20function.png" alt="Caliper Function final design" loading="lazy"></button><span class="thumb-name">Caliper Function</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/fluid%20level.png" aria-label="Enlarge Fluid Level"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/fluid%20level.png" alt="Fluid Level final design" loading="lazy"></button><span class="thumb-name">Fluid Level</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/pad%20thickness.png" aria-label="Enlarge Pad Thickness"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/pad%20thickness.png" alt="Pad Thickness final design" loading="lazy"></button><span class="thumb-name">Pad Thickness</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/rotor%20inspect.png" aria-label="Enlarge Rotor Inspection"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/rotor%20inspect.png" alt="Rotor Inspection final design" loading="lazy"></button><span class="thumb-name">Rotor Inspection</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/REPORT%20ISSUE.png" aria-label="Enlarge Report Issue"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/REPORT%20ISSUE.png" alt="Report Issue final design" loading="lazy"></button><span class="thumb-name">Report Issue</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/TRACKINGSYS/Report%20submitted.png" aria-label="Enlarge Report Submitted"><img src="../../images/UIDESIGNFIGMA/TRACKINGSYS/Report%20submitted.png" alt="Report Submitted final design" loading="lazy"></button><span class="thumb-name">Report Submitted</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <p class="cta-label">Next Project</p>
+  <a href="../designs.html" class="cta-link">See more work →</a>
+  <p class="cta-desc">Explore other case studies and projects in the portfolio.</p>
+</section>
+
+<footer>
+  <p>© 2026 Kent John C. Domalaon · UI/UX Designer &amp; Frontend Developer</p>
+</footer>
+
+<div id="lb" aria-hidden="true"><span>×</span><img alt=""></div>
+<script src="trackingsys.js"></script>
+</body>
+</html>

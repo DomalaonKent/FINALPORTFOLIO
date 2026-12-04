@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>R5 V2 Intranet System — Project Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="r5v2intranet.css">
+  <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'light')}catch(e){}</script>
+</head>
+<body>
+<canvas id="constellation-canvas"></canvas>
+
+<nav>
+  <a href="../../index.html" class="nav-logo">KJD.</a>
+  <ul class="nav-links">
+    <li><a href="../../index.html">Home</a></li>
+    <li><a href="../../about.html">About</a></li>
+    <li><a href="../../DESIGNPAGES/designs.html">Designs</a></li>
+    <li><a href="../projects.html">Projects</a></li>
+    <li><a href="../../contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="../projects.html" class="nav-back">← Back to Projects</a>
+    <button class="theme-btn" type="button" aria-label="Toggle light and dark mode"><span class="theme-icon">🌙</span><span class="theme-label">Dark</span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="hero">
+  <div class="hero-top">
+    <div>
+      <p class="eyebrow">Project Case Study · Internship · NTC Region V</p>
+      <h1 class="hero-title">R5 V2<br><span>Intranet</span><br>System</h1>
+      <p class="hero-desc">An enterprise intranet for NTC Region V that tracks connectivity data, maps validated barangays across Bicol, and replaces Excel files and paper records with one system.</p>
+    </div>
+    <div class="hero-img">
+      <img src="../../images/PROJECTSFINAL/R5V2INTRANET/dashboard.png" alt="R5 V2 Intranet System screenshot">
+    </div>
+  </div>
+  <dl class="hero-meta">
+    <div><dt>Role</dt><dd>UI/UX Designer<br>Frontend Developer</dd></div>
+    <div><dt>Type</dt><dd>Internship project<br>Enterprise intranet</dd></div>
+    <div><dt>Stack</dt><dd>Angular · FastAPI<br>MySQL · CoreUI</dd></div>
+    <div><dt>Focus</dt><dd>Data-dense tables<br>Interactive maps</dd></div>
+  </dl>
+</header>
+
+<!-- 01 OVERVIEW -->
+<section class="section" id="overview">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">01</span><span class="sec-name">Overview</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Project Overview</h2>
+      <p class="lead"><strong>R5 V2 Intranet</strong> is the primary internal platform for NTC Region V staff. It centralizes connectivity validation records, interactive maps of the Bicol region, and telco analytics across five network layers.</p>
+      <dl class="dl">
+        <div class="dl-row"><dt>Role</dt><dd>UI/UX Designer and Frontend Developer, working on wireframes, UI, the design system, and the Angular build.</dd></div>
+        <div class="dl-row"><dt>Scope</dt><dd>Login, Dashboard, and five data modules: Validation, Internet Gateway Facility, Core / Backbone, Middle Mile, and Last Mile.</dd></div>
+        <div class="dl-row"><dt>Goal</dt><dd>Replace Excel files, paper records, and email chains with one system that shows the full picture of Bicol region connectivity.</dd></div>
+      </dl>
+      <p class="stack-line"><b>Platform</b>Web application<i>/</i><b>Stack</b>Angular · FastAPI · MySQL<i>/</i><b>UI Library</b>CoreUI for Angular<i>/</i><b>Auth</b>Firebase Auth · JWT</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 CHALLENGE -->
+<section class="section" id="challenge">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">02</span><span class="sec-name">Challenge</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">The Challenge</h2>
+      <p class="quote">How might we give NTC Region V one internal system where engineers log connectivity data quickly and management sees regional progress without asking anyone?</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">A</span><h3 class="item-title">Two user types</h3><p class="item-desc">Engineers enter and validate data while management reviews progress. One interface had to serve both.</p></div>
+        <div class="item"><span class="item-num">B</span><h3 class="item-title">Five network layers</h3><p class="item-desc">Validation, IGF, Core / Backbone, Middle Mile, and Last Mile each needed their own data view.</p></div>
+        <div class="item"><span class="item-num">C</span><h3 class="item-title">Dense but scannable</h3><p class="item-desc">Tables with many columns had to stay readable for people who use them all day.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 KEY FEATURES -->
+<section class="section" id="features">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">03</span><span class="sec-name">Features</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Key Features</h2>
+      <p class="lead">Six features built around the engineers' daily workflow.</p>
+      <div class="cols cols-2">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Interactive Regional Map</h3><p class="item-desc">A live map of the Bicol region showing newly validated barangays by telco, plotted by coordinates.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Per-Telco Analytics</h3><p class="item-desc">Summary cards for Smart, Globe, DITO, and All Telcos with total tests, average upload and download, and weak or no-signal barangays.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">Monthly Target Tracking</h3><p class="item-desc">A dashboard gauge of validated versus target barangays, so management sees progress at a glance.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">Excel Upload Integration</h3><p class="item-desc">Bulk upload from Excel or CSV instead of manual entry, with coordinate plotting for the map layer.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Cascading Location Filters</h3><p class="item-desc">Region, Province, City / Municipality, and Barangay drill-down filters on every module.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Secure Internal Authentication</h3><p class="item-desc">Firebase Auth with JWT, signing in by NTC ID Number or Google account, restricted to NTC Region V staff.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 TECHNICAL NOTES -->
+<section class="section" id="technical">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">04</span><span class="sec-name">Technical</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Technical Notes</h2>
+      <p class="lead">The pieces that make the data modules work.</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">One module pattern</h3><p class="item-desc">Every module uses the same layout: summary cards, then filters, then a paginated table. Engineers learn it once and apply it everywhere.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Bulk ingest from Excel</h3><p class="item-desc">A formatted Excel file is uploaded and every record is ingested at once. The system aggregates per-telco stats and updates the map.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">Maps without paid tiles</h3><p class="item-desc">The validation map uses Leaflet with OpenStreetMap tiles, with markers plotted from each record's coordinates.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 PROCESS -->
+<section class="section wide" id="process">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">05</span><span class="sec-name">Process</span></aside>
+    <div>
+      <div class="rv">
+        <h2 class="sec-title">From Wireframe to Final Design</h2>
+        <p class="lead">The wireframes defined the shared layout for all seven screens. The Figma UI added the dark theme and telco colors, and the built Angular frontend follows it. Click any screen to enlarge. <a href="../../DESIGNPAGES/R5V2INTRANET/r5v2intranet.html">Read the UI/UX case study</a>.</p>
+      </div>
+
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 01</span><h3 class="stage-title">Wireframe</h3><p class="stage-desc">Layout and hierarchy only: the sidebar, summary cards, filters, and table on each screen.</p></div>
+        <div class="stage-row"><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/R5V2INTRANET/NTC%20Portal%20-%20Lofi%20Wireframe.png" aria-label="Enlarge Login"><img src="../../images/WIREFRAME/R5V2INTRANET/NTC%20Portal%20-%20Lofi%20Wireframe.png" alt="Login wireframe" loading="lazy"></button><span class="thumb-name">Login</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/R5V2INTRANET/NTC%20Dashboard%20-%20Lofi%20Wireframe.png" aria-label="Enlarge Dashboard"><img src="../../images/WIREFRAME/R5V2INTRANET/NTC%20Dashboard%20-%20Lofi%20Wireframe.png" alt="Dashboard wireframe" loading="lazy"></button><span class="thumb-name">Dashboard</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/R5V2INTRANET/NTC%20Portal%20-%20Validation%20Lofi%20Wireframe.png" aria-label="Enlarge Validation"><img src="../../images/WIREFRAME/R5V2INTRANET/NTC%20Portal%20-%20Validation%20Lofi%20Wireframe.png" alt="Validation wireframe" loading="lazy"></button><span class="thumb-name">Validation</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/R5V2INTRANET/NTC%20Portal%20-%20Internet%20gateway%20Lofi%20Wireframe.png" aria-label="Enlarge IGF"><img src="../../images/WIREFRAME/R5V2INTRANET/NTC%20Portal%20-%20Internet%20gateway%20Lofi%20Wireframe.png" alt="IGF wireframe" loading="lazy"></button><span class="thumb-name">IGF</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/R5V2INTRANET/Backbone%20Lofi%20Wireframe.png" aria-label="Enlarge Core / Backbone"><img src="../../images/WIREFRAME/R5V2INTRANET/Backbone%20Lofi%20Wireframe.png" alt="Core / Backbone wireframe" loading="lazy"></button><span class="thumb-name">Core / Backbone</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/R5V2INTRANET/NTC%20Portal%20-%20Middle%20Mile%20Lofi%20Wireframe.png" aria-label="Enlarge Middle Mile"><img src="../../images/WIREFRAME/R5V2INTRANET/NTC%20Portal%20-%20Middle%20Mile%20Lofi%20Wireframe.png" alt="Middle Mile wireframe" loading="lazy"></button><span class="thumb-name">Middle Mile</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/R5V2INTRANET/NTC%20Portal%20-%20Last%20Mile%20Lofi%20Wireframe.png" aria-label="Enlarge Last Mile"><img src="../../images/WIREFRAME/R5V2INTRANET/NTC%20Portal%20-%20Last%20Mile%20Lofi%20Wireframe.png" alt="Last Mile wireframe" loading="lazy"></button><span class="thumb-name">Last Mile</span></div></div>
+      </div>
+
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 02</span><h3 class="stage-title">UI design</h3><p class="stage-desc">The visual design in Figma: the dark theme, telco color coding, and the sidebar navigation.</p></div>
+        <div class="stage-row"><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/R5V2INTRANET/LOGIN.png" aria-label="Enlarge Login"><img src="../../images/UIDESIGNFIGMA/R5V2INTRANET/LOGIN.png" alt="Login ui design" loading="lazy"></button><span class="thumb-name">Login</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/R5V2INTRANET/DASHBOARD.png" aria-label="Enlarge Dashboard"><img src="../../images/UIDESIGNFIGMA/R5V2INTRANET/DASHBOARD.png" alt="Dashboard ui design" loading="lazy"></button><span class="thumb-name">Dashboard</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/R5V2INTRANET/Validation.png" aria-label="Enlarge Validation"><img src="../../images/UIDESIGNFIGMA/R5V2INTRANET/Validation.png" alt="Validation ui design" loading="lazy"></button><span class="thumb-name">Validation</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/R5V2INTRANET/Internet%20Gateway%20Facility.png" aria-label="Enlarge IGF"><img src="../../images/UIDESIGNFIGMA/R5V2INTRANET/Internet%20Gateway%20Facility.png" alt="IGF ui design" loading="lazy"></button><span class="thumb-name">IGF</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/R5V2INTRANET/Backbone.png" aria-label="Enlarge Core / Backbone"><img src="../../images/UIDESIGNFIGMA/R5V2INTRANET/Backbone.png" alt="Core / Backbone ui design" loading="lazy"></button><span class="thumb-name">Core / Backbone</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/R5V2INTRANET/Middlel%20Mile.png" aria-label="Enlarge Middle Mile"><img src="../../images/UIDESIGNFIGMA/R5V2INTRANET/Middlel%20Mile.png" alt="Middle Mile ui design" loading="lazy"></button><span class="thumb-name">Middle Mile</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/R5V2INTRANET/Middlel%20Mile-1.png" aria-label="Enlarge Last Mile"><img src="../../images/UIDESIGNFIGMA/R5V2INTRANET/Middlel%20Mile-1.png" alt="Last Mile ui design" loading="lazy"></button><span class="thumb-name">Last Mile</span></div></div>
+      </div>
+
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 03</span><h3 class="stage-title">Final design</h3><p class="stage-desc">The built Angular frontend, matching the wireframe structure.</p></div>
+        <div class="stage-row"><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/R5V2INTRANET/ntclogin.png" aria-label="Enlarge Login"><img src="../../images/PROJECTSFINAL/R5V2INTRANET/ntclogin.png" alt="Login final design" loading="lazy"></button><span class="thumb-name">Login</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/R5V2INTRANET/dashboard.png" aria-label="Enlarge Dashboard"><img src="../../images/PROJECTSFINAL/R5V2INTRANET/dashboard.png" alt="Dashboard final design" loading="lazy"></button><span class="thumb-name">Dashboard</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/R5V2INTRANET/validation%20data.png" aria-label="Enlarge Validation"><img src="../../images/PROJECTSFINAL/R5V2INTRANET/validation%20data.png" alt="Validation final design" loading="lazy"></button><span class="thumb-name">Validation</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/R5V2INTRANET/internetgateway.png" aria-label="Enlarge IGF"><img src="../../images/PROJECTSFINAL/R5V2INTRANET/internetgateway.png" alt="IGF final design" loading="lazy"></button><span class="thumb-name">IGF</span></div><div class="thumb-wrap"><div class="thumb pending" aria-label="Core / Backbone screenshot pending"><span>Screenshot pending</span></div><span class="thumb-name">Core / Backbone</span></div><div class="thumb-wrap"><div class="thumb pending" aria-label="Middle Mile screenshot pending"><span>Screenshot pending</span></div><span class="thumb-name">Middle Mile</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/R5V2INTRANET/data1.png" aria-label="Enlarge Last Mile"><img src="../../images/PROJECTSFINAL/R5V2INTRANET/data1.png" alt="Last Mile final design" loading="lazy"></button><span class="thumb-name">Last Mile</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <p class="cta-label">Next Project</p>
+  <a href="../projects.html" class="cta-link">See more work →</a>
+  <p class="cta-desc">Explore other projects in the portfolio.</p>
+</section>
+
+<footer>
+  <p>© 2026 Kent John C. Domalaon · UI/UX Designer &amp; Frontend Developer</p>
+</footer>
+
+<div id="lb" aria-hidden="true"><span>×</span><img alt=""></div>
+<script src="r5v2intranet.js"></script>
+</body>
+</html>

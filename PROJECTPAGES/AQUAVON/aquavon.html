@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aquavon — Project Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="aquavon.css">
+  <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'light')}catch(e){}</script>
+</head>
+<body>
+<canvas id="constellation-canvas"></canvas>
+
+<nav>
+  <a href="../../index.html" class="nav-logo">KJD.</a>
+  <ul class="nav-links">
+    <li><a href="../../index.html">Home</a></li>
+    <li><a href="../../about.html">About</a></li>
+    <li><a href="../../DESIGNPAGES/designs.html">Designs</a></li>
+    <li><a href="../projects.html">Projects</a></li>
+    <li><a href="../../contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="../projects.html" class="nav-back">← Back to Projects</a>
+    <button class="theme-btn" type="button" aria-label="Toggle light and dark mode"><span class="theme-icon">🌙</span><span class="theme-label">Dark</span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="hero">
+  <div class="hero-top">
+    <div>
+      <p class="eyebrow">Project Case Study · Full-Stack · Aquavon</p>
+      <h1 class="hero-title">Aquavon<br><span>Water Refilling</span><br>Station</h1>
+      <p class="hero-desc">A full-stack management system for a water refilling station: an Angular admin dashboard on a FastAPI and PostgreSQL backend that keeps orders, inventory, drivers, and payments in one place.</p>
+    </div>
+    <div class="hero-img">
+      <img src="../../images/PROJECTSFINAL/AQUAVON/image5.png" alt="Aquavon screenshot">
+    </div>
+  </div>
+  <dl class="hero-meta">
+    <div><dt>Role</dt><dd>UI/UX Designer<br>Full-Stack Developer</dd></div>
+    <div><dt>Type</dt><dd>Personal project<br>Management system</dd></div>
+    <div><dt>Stack</dt><dd>Angular · FastAPI<br>PostgreSQL</dd></div>
+    <div><dt>Focus</dt><dd>Data-dense dashboard<br>Operations workflow</dd></div>
+  </dl>
+</header>
+
+<!-- 01 OVERVIEW -->
+<section class="section" id="overview">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">01</span><span class="sec-name">Overview</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Project Overview</h2>
+      <p class="lead"><strong>Aquavon</strong> replaces the paper logbook, text-message dispatch, and handwritten inventory of a Philippine water refilling station with one connected system for customers, staff, and drivers.</p>
+      <dl class="dl">
+        <div class="dl-row"><dt>Role</dt><dd>UI/UX Designer and Full-Stack Developer, covering Figma design, the Angular dashboard, the FastAPI backend, and the PostgreSQL schema.</dd></div>
+        <div class="dl-row"><dt>Scope</dt><dd>A login screen plus the admin dashboard modules: Dashboard, Orders, Transactions, Inventory, Driver &amp; Commission, and Settings.</dd></div>
+        <div class="dl-row"><dt>Goal</dt><dd>One shared system where owners see the whole station live, and drivers know their deliveries and commission without texting.</dd></div>
+        <div class="dl-row"><dt>Links</dt><dd><a href="#">Visit live site</a> &nbsp;·&nbsp; <a href="#">View code on GitHub</a></dd></div>
+      </dl>
+      <p class="stack-line"><b>Platform</b>Web dashboard<i>/</i><b>Frontend</b>Angular<i>/</i><b>Backend</b>FastAPI · PostgreSQL<i>/</i><b>Design</b>Figma</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 CHALLENGE -->
+<section class="section" id="challenge">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">02</span><span class="sec-name">Challenge</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">The Challenge</h2>
+      <p class="quote">How might we build one system that gives owners live visibility into orders and inventory and keeps drivers informed, all without manual paperwork?</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">A</span><h3 class="item-title">Three users, one system</h3><p class="item-desc">Customers, staff, and drivers each use it differently, but every screen reads from the same data.</p></div>
+        <div class="item"><span class="item-num">B</span><h3 class="item-title">Busy, non-technical staff</h3><p class="item-desc">Station staff need to find what they want in one tap, not learn a complicated tool.</p></div>
+        <div class="item"><span class="item-num">C</span><h3 class="item-title">Many modules, one pattern</h3><p class="item-desc">Orders, stock, drivers, payments, and settings had to feel like a single product.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 KEY FEATURES -->
+<section class="section" id="features">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">03</span><span class="sec-name">Features</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Key Features</h2>
+      <p class="lead">Six features, each answering a broken part of the old paper workflow.</p>
+      <div class="cols cols-2">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Unified Order Management</h3><p class="item-desc">App orders and walk-in or phone orders land in one filterable orders table with live status.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Live Inventory</h3><p class="item-desc">Container and gallon stock update on every dispatched order, with low-stock alerts the owner can see from anywhere.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">Driver &amp; Commission Tracking</h3><p class="item-desc">Dispatchers assign deliveries in the dashboard and commission is calculated per delivery automatically.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">Transaction Records</h3><p class="item-desc">Every completed delivery logs a payment with method, amount, driver, and time, replacing receipts and screenshots.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Configurable Settings</h3><p class="item-desc">Owners update pricing, delivery zones, hours, and user roles without touching code.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Real-Time Backend</h3><p class="item-desc">FastAPI and PostgreSQL keep the app and dashboard in sync, so status changes show up on both right away.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 TECHNICAL NOTES -->
+<section class="section" id="technical">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">04</span><span class="sec-name">Technical</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Technical Notes</h2>
+      <p class="lead">How the stack fits together behind the dashboard.</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Angular dashboard</h3><p class="item-desc">Every module follows the same layout: page title, summary cards, filters, then a data table or panel, so staff learn it once.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">FastAPI backend</h3><p class="item-desc">One API serves the dashboard and the mobile app, so orders, stock, and payments stay consistent across both.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">PostgreSQL schema</h3><p class="item-desc">Orders, inventory, drivers, and transactions are related tables, which lets one dispatched order update stock, commission, and payment records together.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 PROCESS -->
+<section class="section wide" id="process">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">05</span><span class="sec-name">Process</span></aside>
+    <div>
+      <div class="rv">
+        <h2 class="sec-title">From Wireframe to Final Design</h2>
+        <p class="lead">The wireframes locked the layout of all eight screens. The Figma UI added the blue brand and component system, and the built dashboard follows it screen for screen. Click any screen to enlarge. <a href="../../DESIGNPAGES/AQUAVON/aquavon.html">Read the UI/UX case study</a>.</p>
+      </div>
+
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 01</span><h3 class="stage-title">Wireframe</h3><p class="stage-desc">Layout and hierarchy only: where the summary cards, filters, tables, and modals sit on each screen.</p></div>
+        <div class="stage-row"><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Login%20(Wireframe).png" aria-label="Enlarge Login"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Login%20(Wireframe).png" alt="Login wireframe" loading="lazy"></button><span class="thumb-name">Login</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Dashboard%20(Wireframe).png" aria-label="Enlarge Dashboard"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Dashboard%20(Wireframe).png" alt="Dashboard wireframe" loading="lazy"></button><span class="thumb-name">Dashboard</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Orders%20(Wireframe).png" aria-label="Enlarge Orders"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Orders%20(Wireframe).png" alt="Orders wireframe" loading="lazy"></button><span class="thumb-name">Orders</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20New%20Order%20Modal%20(Wireframe).png" aria-label="Enlarge New Order"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20New%20Order%20Modal%20(Wireframe).png" alt="New Order wireframe" loading="lazy"></button><span class="thumb-name">New Order</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Inventory%20(Wireframe).png" aria-label="Enlarge Inventory"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Inventory%20(Wireframe).png" alt="Inventory wireframe" loading="lazy"></button><span class="thumb-name">Inventory</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Driver%20%26%20Commission%20(Wireframe).png" aria-label="Enlarge Driver &amp; Commission"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Driver%20%26%20Commission%20(Wireframe).png" alt="Driver &amp; Commission wireframe" loading="lazy"></button><span class="thumb-name">Driver &amp; Commission</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Transactions%20(Wireframe).png" aria-label="Enlarge Transactions"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Transactions%20(Wireframe).png" alt="Transactions wireframe" loading="lazy"></button><span class="thumb-name">Transactions</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Settings%20(Wireframe).png" aria-label="Enlarge Settings"><img src="../../images/WIREFRAME/AQUAVON/Aquavon%20%E2%80%94%20Settings%20(Wireframe).png" alt="Settings wireframe" loading="lazy"></button><span class="thumb-name">Settings</span></div></div>
+      </div>
+
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 02</span><h3 class="stage-title">UI design</h3><p class="stage-desc">The visual design in Figma: the blue palette, type scale, and reusable dashboard components.</p></div>
+        <div class="stage-row"><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Login%20-%20Aquavon%20Styling%20(Refined).png" aria-label="Enlarge Login"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Login%20-%20Aquavon%20Styling%20(Refined).png" alt="Login ui design" loading="lazy"></button><span class="thumb-name">Login</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Management%20System.png" aria-label="Enlarge Dashboard"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Management%20System.png" alt="Dashboard ui design" loading="lazy"></button><span class="thumb-name">Dashboard</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Orders.png" aria-label="Enlarge Orders"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Orders.png" alt="Orders ui design" loading="lazy"></button><span class="thumb-name">Orders</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Order%20New%20Order.png" aria-label="Enlarge New Order"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Order%20New%20Order.png" alt="New Order ui design" loading="lazy"></button><span class="thumb-name">New Order</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Inventory.png" aria-label="Enlarge Inventory"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Inventory.png" alt="Inventory ui design" loading="lazy"></button><span class="thumb-name">Inventory</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Driver%20and%20Commission.png" aria-label="Enlarge Driver &amp; Commission"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Driver%20and%20Commission.png" alt="Driver &amp; Commission ui design" loading="lazy"></button><span class="thumb-name">Driver &amp; Commission</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Transaction.png" aria-label="Enlarge Transactions"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Transaction.png" alt="Transactions ui design" loading="lazy"></button><span class="thumb-name">Transactions</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Settings.png" aria-label="Enlarge Settings"><img src="../../images/UIDESIGNFIGMA/AQUAVON/Aquavon%20Settings.png" alt="Settings ui design" loading="lazy"></button><span class="thumb-name">Settings</span></div></div>
+      </div>
+
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 03</span><h3 class="stage-title">Final design</h3><p class="stage-desc">The built Angular dashboard, matching the wireframe structure one-to-one.</p></div>
+        <div class="stage-row"><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image3.png" aria-label="Enlarge Login"><img src="../../images/PROJECTSFINAL/AQUAVON/image3.png" alt="Login final design" loading="lazy"></button><span class="thumb-name">Login</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image5.png" aria-label="Enlarge Dashboard"><img src="../../images/PROJECTSFINAL/AQUAVON/image5.png" alt="Dashboard final design" loading="lazy"></button><span class="thumb-name">Dashboard</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image6.png" aria-label="Enlarge Orders"><img src="../../images/PROJECTSFINAL/AQUAVON/image6.png" alt="Orders final design" loading="lazy"></button><span class="thumb-name">Orders</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image1.png" aria-label="Enlarge New Order"><img src="../../images/PROJECTSFINAL/AQUAVON/image1.png" alt="New Order final design" loading="lazy"></button><span class="thumb-name">New Order</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image2.png" aria-label="Enlarge Inventory"><img src="../../images/PROJECTSFINAL/AQUAVON/image2.png" alt="Inventory final design" loading="lazy"></button><span class="thumb-name">Inventory</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image4.png" aria-label="Enlarge Driver &amp; Commission"><img src="../../images/PROJECTSFINAL/AQUAVON/image4.png" alt="Driver &amp; Commission final design" loading="lazy"></button><span class="thumb-name">Driver &amp; Commission</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image10.png" aria-label="Enlarge Transactions"><img src="../../images/PROJECTSFINAL/AQUAVON/image10.png" alt="Transactions final design" loading="lazy"></button><span class="thumb-name">Transactions</span></div><div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/AQUAVON/image9.png" aria-label="Enlarge Settings"><img src="../../images/PROJECTSFINAL/AQUAVON/image9.png" alt="Settings final design" loading="lazy"></button><span class="thumb-name">Settings</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <p class="cta-label">Next Project</p>
+  <a href="../projects.html" class="cta-link">See more work →</a>
+  <p class="cta-desc">Explore other projects in the portfolio.</p>
+</section>
+
+<footer>
+  <p>© 2026 Kent John C. Domalaon · UI/UX Designer &amp; Frontend Developer</p>
+</footer>
+
+<div id="lb" aria-hidden="true"><span>×</span><img alt=""></div>
+<script src="aquavon.js"></script>
+</body>
+</html>

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skyline Residences — Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="realestate.css">
+  <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'light')}catch(e){}</script>
+</head>
+<body>
+<canvas id="constellation-canvas"></canvas>
+
+<nav>
+  <a href="../../index.html" class="nav-logo">KJD.</a>
+  <ul class="nav-links">
+    <li><a href="../../index.html">Home</a></li>
+    <li><a href="../../about.html">About</a></li>
+    <li><a href="../designs.html">Designs</a></li>
+    <li><a href="../../PROJECTPAGES/projects.html">Projects</a></li>
+    <li><a href="../../contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="../designs.html" class="nav-back">← Back to Designs</a>
+    <button class="theme-btn" type="button" aria-label="Toggle light and dark mode"><span class="theme-icon">🌙</span><span class="theme-label">Dark</span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="hero">
+  <div class="hero-top">
+    <div>
+      <p class="eyebrow">Case Study · Concept · Skyline Residences</p>
+      <h1 class="hero-title">Skyline<br><span>Residences</span></h1>
+      <p class="hero-desc">A premium real estate website for a condominium development in Metro City, designed to help buyers see the lifestyle, compare units with confidence, and take the next step with a tour or inquiry.</p>
+    </div>
+    <div class="hero-img">
+      <img src="../../images/PROJECTSFINAL/REALESTATE/image12.png" alt="Skyline Residences website design">
+    </div>
+  </div>
+  <dl class="hero-meta">
+    <div><dt>Role</dt><dd>UI/UX Designer</dd></div>
+    <div><dt>Type</dt><dd>Concept project<br>Real estate website</dd></div>
+    <div><dt>Tools</dt><dd>Figma</dd></div>
+    <div><dt>Focus</dt><dd>Unit discovery<br>Inquiry flow</dd></div>
+  </dl>
+</header>
+
+<!-- 01 OVERVIEW -->
+<section class="section" id="overview">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">01</span><span class="sec-name">Overview</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Project Overview</h2>
+      <p class="lead"><strong>Skyline Residences</strong> is a real estate concept built around one idea: a condo should be sold by showing how it feels to live there, not just by listing its price. I designed the full website, from the first impression to the tour request.</p>
+      <dl class="dl">
+        <div class="dl-row"><dt>Role</dt><dd>UI/UX Designer, working on research, flows, wireframes, UI design, and the design system.</dd></div>
+        <div class="dl-row"><dt>Scope</dt><dd>Six pages: Home, About Us, Properties, Unit Details, Amenities, and Contact Us, plus Inquire and Schedule a Tour modals. Built for first-time buyers, investors, and relocating families.</dd></div>
+        <div class="dl-row"><dt>Deliverables</dt><dd>Wireframes, high-fidelity UI in Figma, a design system, and the final screens.</dd></div>
+        <div class="dl-row"><dt>Goal</dt><dd>Make units easy to browse and compare, show daily life through amenities and location, and make inquiring or booking a tour possible from any page.</dd></div>
+      </dl>
+      <p class="stack-line"><b>Platform</b>Web<i>/</i><b>Tool</b>Figma<i>/</i><b>Context</b>Concept project<i>/</i><b>Pages</b>6</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 CHALLENGE -->
+<section class="section" id="challenge">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">02</span><span class="sec-name">Challenge</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">The Challenge</h2>
+      <p class="quote">How might we design a real estate website that makes buyers feel the value of a home, helps them compare units easily, and gives them the confidence to take the next step without pressure?</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">A</span><h3 class="item-title">Listings, not a lifestyle</h3><p class="item-desc">Most condo sites open with a database of units, so buyers never feel what living there is like.</p></div>
+        <div class="item"><span class="item-num">B</span><h3 class="item-title">Details are scattered</h3><p class="item-desc">Prices, sizes, and features sit in PDFs or on separate pages, which makes comparing units slow.</p></div>
+        <div class="item"><span class="item-num">C</span><h3 class="item-title">Inquiring feels heavy</h3><p class="item-desc">A generic contact form with no tour option makes the next step feel like a commitment.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 THE PROBLEM -->
+<section class="section" id="problem">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">03</span><span class="sec-name">The Problem</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Understanding the Problem</h2>
+      <p class="lead">Most property sites feel like searchable databases: rows of listings, a filter panel, and a price tag. <strong>Six gaps became design requirements.</strong></p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Database, Not a Home</h3><p class="item-desc">Grid-first layouts bury the lifestyle and community feel that drives a purchase.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">No Amenity Context</h3><p class="item-desc">Facilities were listed without photos, scale, or any sense of daily life.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">Unclear Unit Details</h3><p class="item-desc">Room sizes, inclusions, and pricing were missing or hidden in downloads.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">Hard to Compare</h3><p class="item-desc">Buyers could not filter by type, location, or price in one place.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">High-Friction Inquiry</h3><p class="item-desc">No way to book a tour or ask a question about one specific unit.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Weak Trust Signals</h3><p class="item-desc">Little proof of who the developer is, where the project sits, or how to reach them.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 UX RESEARCH -->
+<section class="section" id="research">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">04</span><span class="sec-name">UX Research</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">UX Research</h2>
+      <p class="lead">Research focused on where buyer confidence breaks down in a high-stakes purchase that most people only make once or twice.</p>
+      <div class="cols cols-2" style="margin-top:48px">
+        <div class="item"><span class="item-num">METHOD 01</span><h3 class="item-title">Competitor analysis</h3><p class="item-desc">Reviewed condo and developer sites. Most opened with a listing grid, hid unit details, and offered only a generic contact form.</p></div>
+        <div class="item"><span class="item-num">METHOD 02</span><h3 class="item-title">Buyer journey mapping</h3><p class="item-desc">Traced the path from "considering a condo" to "booked a tour" to find where doubt crept in and momentum stalled.</p></div>
+      </div>
+      <p class="quote" style="margin-top:56px">Buyers did not need more listings. They needed more context: what the space feels like, what is nearby, and what happens after they reach out.</p>
+
+      <h3 class="sub-title">Who we designed for</h3>
+      <div class="cols cols-3" style="margin-top:0">
+        <div class="persona">
+          <div class="persona-role">First-Time Buyer</div>
+          <h4 class="persona-name">Andrea Santos</h4>
+          <p class="persona-meta">28 · Marketing executive · High tech</p>
+          <p class="persona-desc">Wants to stop renting but is unsure which unit type fits her budget and needs.</p>
+          <ul class="plain-list">
+            <li>Needs clear starting prices up front</li>
+            <li>Wants to see the space before a visit</li>
+            <li>Intimidated by long inquiry forms</li>
+          </ul>
+        </div>
+        <div class="persona">
+          <div class="persona-role">Investor</div>
+          <h4 class="persona-name">Marco Villanueva</h4>
+          <p class="persona-meta">38 · Business owner · High tech</p>
+          <p class="persona-desc">Compares several developments at once and wants quick, credible facts.</p>
+          <ul class="plain-list">
+            <li>Needs to compare unit specs fast</li>
+            <li>Wants location and transport context</li>
+            <li>Has no patience for slow contact flows</li>
+          </ul>
+        </div>
+        <div class="persona">
+          <div class="persona-role">Relocating Family</div>
+          <h4 class="persona-name">The Reyes Family</h4>
+          <p class="persona-meta">35–42 · Dual income · Medium tech</p>
+          <p class="persona-desc">Moving from a house to a condo and prioritizing amenities, safety, and space.</p>
+          <ul class="plain-list">
+            <li>Needs family amenities clearly shown</li>
+            <li>Wants to know room sizes and layouts</li>
+            <li>Prefers talking to a real person</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">What testing revealed</h3>
+      <div class="cols cols-2" style="margin-top:0">
+        <div>
+          <h4 class="list-head">Issues found</h4>
+          <ul class="plain-list">
+            <li>Buyers wanted the unit size and location on the card without opening it</li>
+            <li>The inquiry form felt long when it did not say which unit it was for</li>
+            <li>Tour booking was missing from the unit pages at first</li>
+            <li>Amenities were hard to picture without photos</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="list-head">Improvements made</h4>
+          <ul class="plain-list">
+            <li>Added bedroom, bathroom, size, and location to every unit card</li>
+            <li>Inquire and Schedule a Tour modals now show the selected unit beside the form</li>
+            <li>Added Inquire This Property and Schedule a Tour buttons to every unit page</li>
+            <li>Built an Amenities page with a photo for each facility</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 THE SOLUTION -->
+<section class="section" id="solution">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">05</span><span class="sec-name">The Solution</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">The Solution</h2>
+      <p class="lead">Six design decisions, each answering a gap from the research, spread across six pages.</p>
+      <div class="cols cols-2">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Photo-Led Cards</h3><p class="item-desc">Every unit card leads with a large interior photo, a Best Seller or Popular badge, and the starting price.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Filters That Match Buying</h3><p class="item-desc">Type, location, price, and more sit in one bar, with a live count of matching properties.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">One Page Per Unit</h3><p class="item-desc">Gallery, price, size, features, and amenities are together, with Inquire and Schedule a Tour right there.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">Amenities as Showcase</h3><p class="item-desc">Eight facilities with photos and short descriptions, plus a Prime Location block with travel times.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Two Easy Next Steps</h3><p class="item-desc">Inquire Now and Schedule a Tour open as modals, so buyers never leave the page they are on.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Trust Built In</h3><p class="item-desc">Clear about section, values, mission and vision, plus full contact details and quick contacts.</p></div>
+      </div>
+
+      <h3 class="sub-title">Six pages, one structure</h3>
+      <p class="sub-note">Every page shares the same navy navigation bar, a clear headline block, and a path to inquiring or booking a tour.</p>
+      <div class="cols cols-3" style="margin-top:0">
+        <div class="item"><span class="item-num">PAGE 01</span><h4 class="item-title">Home</h4><p class="item-desc">Hero with inquiry form, featured units, amenities, and location.</p></div>
+        <div class="item"><span class="item-num">PAGE 02</span><h4 class="item-title">About Us</h4><p class="item-desc">Company story, values, mission, and vision.</p></div>
+        <div class="item"><span class="item-num">PAGE 03</span><h4 class="item-title">Properties</h4><p class="item-desc">Filterable list of unit cards with prices and features.</p></div>
+        <div class="item"><span class="item-num">PAGE 04</span><h4 class="item-title">Unit Details</h4><p class="item-desc">Gallery, specs, features, and inquiry or tour actions.</p></div>
+        <div class="item"><span class="item-num">PAGE 05</span><h4 class="item-title">Amenities</h4><p class="item-desc">Eight facilities with photos and a prime location map.</p></div>
+        <div class="item"><span class="item-num">PAGE 06</span><h4 class="item-title">Contact Us</h4><p class="item-desc">Message form, visit details, and quick contacts.</p></div>
+      </div>
+
+      <h3 class="sub-title">Before and after</h3>
+      <div class="ba">
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">Listings were a plain table of rows with a price tag and little else.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">Photo-led unit cards with badges, key specs, features, and two clear actions.</p></div>
+        </div>
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">Amenities were a short bullet list with no sense of quality or scale.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">A dedicated page with photography for each facility and a Prime Location block.</p></div>
+        </div>
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">One generic contact form was the only way to ask a question.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">Inquire Now and Schedule a Tour modals open from any unit, with the unit details beside the form.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 DESIGN SYSTEM -->
+<section class="section" id="design-system">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">06</span><span class="sec-name">Design System</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Design System</h2>
+      <p class="lead">A premium, architectural visual language that keeps all six pages consistent.</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Navy + Gold</h3><p class="item-desc">Deep navy signals trust and permanence, while gold is saved for prices, active links, and key actions.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Photo-Led Layouts</h3><p class="item-desc">Large architectural and interior photos carry each page before any copy is read.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">Clean White Cards</h3><p class="item-desc">Soft shadows and rounded corners keep dense unit data easy to scan.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">Warm Cream Bands</h3><p class="item-desc">Alternating cream and white sections separate content without hard lines.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Gold Price Tags</h3><p class="item-desc">Prices always use gold, so buyers can find them instantly on every card.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Persistent Inquire CTA</h3><p class="item-desc">Inquire Now appears in the footer, the hero, and on every unit.</p></div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">Typography</div>
+        <div>
+          <div class="type-row"><span class="type-size-label">H1 · 48px Bold</span><span style="font-size:1.6rem;font-weight:800;letter-spacing:-.03em;">Your Dream Condo, Your Better Future</span></div>
+          <div class="type-row"><span class="type-size-label">H2 · 32px Bold</span><span style="font-size:1.25rem;font-weight:800;">Find the Right Unit for You</span></div>
+          <div class="type-row"><span class="type-size-label">H3 · 24px SemiBold</span><span style="font-size:1rem;font-weight:700;">1 Bedroom Unit</span></div>
+          <div class="type-row"><span class="type-size-label">Body · 16px</span><span style="font-size:.9rem;color:var(--ink-light);">Modern living. Prime location. Smart investment.</span></div>
+          <div class="type-row"><span class="type-size-label">Caption · 12px</span><span style="font-size:.78rem;color:var(--ink-light);">Starts at ₱1,890,000</span></div>
+          <div class="type-row"><span class="type-size-label">Button · 14px</span><span style="font-size:.85rem;font-weight:700;">Inquire Now →</span></div>
+        </div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">Color Palette</div>
+        <div class="swatches">
+          <div><div class="swatch-color" style="background:#18263E"></div><div class="swatch-name">Navy</div><div class="swatch-hex">#18263E</div></div>
+          <div><div class="swatch-color" style="background:#101F38"></div><div class="swatch-name">Deep Navy</div><div class="swatch-hex">#101F38</div></div>
+          <div><div class="swatch-color" style="background:#C09743"></div><div class="swatch-name">Gold</div><div class="swatch-hex">#C09743</div></div>
+          <div><div class="swatch-color" style="background:#A67C2E"></div><div class="swatch-name">Dark Gold</div><div class="swatch-hex">#A67C2E</div></div>
+          <div><div class="swatch-color" style="background:#F6F4F0;border:1px solid #e0e0e0"></div><div class="swatch-name">Cream</div><div class="swatch-hex">#F6F4F0</div></div>
+          <div><div class="swatch-color" style="background:#FFFFFF;border:1px solid #e0e0e0"></div><div class="swatch-name">White</div><div class="swatch-hex">#FFFFFF</div></div>
+          <div><div class="swatch-color" style="background:#1F2A3C"></div><div class="swatch-name">Text</div><div class="swatch-hex">#1F2A3C</div></div>
+          <div><div class="swatch-color" style="background:#6B7280"></div><div class="swatch-name">Muted</div><div class="swatch-hex">#6B7280</div></div>
+        </div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">UI Components</div>
+        <div class="comp-row">
+          <div style="padding:12px 28px;background:#C09743;color:#fff;font-weight:700;border-radius:6px">Inquire Now</div>
+          <div style="padding:12px 28px;background:#18263E;color:#fff;font-weight:700;border-radius:6px">View Details</div>
+          <div style="padding:10px 26px;border:2px solid #C09743;color:#A67C2E;font-weight:700;border-radius:6px">Schedule a Tour</div>
+          <div style="padding:6px 14px;background:#18263E;color:#fff;font-size:.72rem;font-weight:700;border-radius:4px;letter-spacing:.06em">BEST SELLER</div>
+          <div style="padding:6px 14px;background:rgba(192,151,67,.18);color:#A67C2E;font-size:.75rem;font-weight:700;border-radius:999px;border:1px solid rgba(192,151,67,.4)">Balcony</div>
+          <div style="width:100%;max-width:280px;padding:10px 2px;border-radius:0;border-bottom:1.5px solid var(--line-strong);color:var(--ink-light)">Full name…</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 PROCESS -->
+<section class="section wide" id="process">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">07</span><span class="sec-name">Process</span></aside>
+    <div>
+      <div class="rv">
+        <h2 class="sec-title">From Wireframe to Final Design</h2>
+        <p class="lead">The structure was locked in at the wireframe stage. Each later stage added visual detail without changing the layout. Click any screen to enlarge.</p>
+      </div>
+
+      <!-- Stage 01 — Wireframe -->
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 01</span><h3 class="stage-title">Wireframe</h3><p class="stage-desc">Layout and hierarchy only: where the hero, unit cards, filters, amenities, and inquiry actions sit on each page, plus the two booking modals.</p></div>
+        <div class="stage-row">
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Home%20%28Wireframe%29.png" aria-label="Enlarge Home"><img src="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Home%20%28Wireframe%29.png" alt="Home wireframe" loading="lazy"></button><span class="thumb-name">Home</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20About%20Us%20%28Wireframe%29.png" aria-label="Enlarge About Us"><img src="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20About%20Us%20%28Wireframe%29.png" alt="About Us wireframe" loading="lazy"></button><span class="thumb-name">About Us</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Properties%20%28Wireframe%29.png" aria-label="Enlarge Properties"><img src="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Properties%20%28Wireframe%29.png" alt="Properties wireframe" loading="lazy"></button><span class="thumb-name">Properties</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Unit%20Details%20%28Wireframe%29.png" aria-label="Enlarge Unit Details"><img src="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Unit%20Details%20%28Wireframe%29.png" alt="Unit Details wireframe" loading="lazy"></button><span class="thumb-name">Unit Details</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Amenities%20%28Wireframe%29.png" aria-label="Enlarge Amenities"><img src="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Amenities%20%28Wireframe%29.png" alt="Amenities wireframe" loading="lazy"></button><span class="thumb-name">Amenities</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Contact%20Us%20%28Wireframe%29.png" aria-label="Enlarge Contact Us"><img src="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Contact%20Us%20%28Wireframe%29.png" alt="Contact Us wireframe" loading="lazy"></button><span class="thumb-name">Contact Us</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Inquire%20Modal%20%28Wireframe%29.png" aria-label="Enlarge Inquire Modal"><img src="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Inquire%20Modal%20%28Wireframe%29.png" alt="Inquire Modal wireframe" loading="lazy"></button><span class="thumb-name">Inquire Modal</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Schedule%20a%20Tour%20Modal%20%28Wireframe%29.png" aria-label="Enlarge Schedule a Tour Modal"><img src="../../images/WIREFRAME/REALESTATE/Skyline%20Residences%20%E2%80%94%20Schedule%20a%20Tour%20Modal%20%28Wireframe%29.png" alt="Schedule a Tour Modal wireframe" loading="lazy"></button><span class="thumb-name">Schedule a Tour Modal</span></div>
+        </div>
+      </div>
+
+      <!-- Stage 02 — UI design -->
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 02</span><h3 class="stage-title">UI design</h3><p class="stage-desc">The visual language applied in Figma: navy and gold palette, photo-led cards, and the full set of desktop pages.</p></div>
+        <div class="stage-row">
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Desktop%20Landing%20Page.png" aria-label="Enlarge Landing"><img src="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Desktop%20Landing%20Page.png" alt="Landing ui design" loading="lazy"></button><span class="thumb-name">Landing</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Extended%20Landing%20Page.png" aria-label="Enlarge Landing (extended)"><img src="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Extended%20Landing%20Page.png" alt="Landing (extended) ui design" loading="lazy"></button><span class="thumb-name">Landing (extended)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Extended%20Properties%20Page.png" aria-label="Enlarge Properties"><img src="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Extended%20Properties%20Page.png" alt="Properties ui design" loading="lazy"></button><span class="thumb-name">Properties</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Extended%20Properties%20Page-1.png" aria-label="Enlarge Properties (continued)"><img src="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Extended%20Properties%20Page-1.png" alt="Properties (continued) ui design" loading="lazy"></button><span class="thumb-name">Properties (continued)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Compact%20Unit%20Details%20Page.png" aria-label="Enlarge Unit Details"><img src="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Compact%20Unit%20Details%20Page.png" alt="Unit Details ui design" loading="lazy"></button><span class="thumb-name">Unit Details</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Compact%20Unit%20Details%20Page-1.png" aria-label="Enlarge Unit Details (continued)"><img src="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Compact%20Unit%20Details%20Page-1.png" alt="Unit Details (continued) ui design" loading="lazy"></button><span class="thumb-name">Unit Details (continued)</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Amenities%20Page%20Replica.png" aria-label="Enlarge Amenities"><img src="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Amenities%20Page%20Replica.png" alt="Amenities ui design" loading="lazy"></button><span class="thumb-name">Amenities</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Contact%20Us%20Page%20Replica.png" aria-label="Enlarge Contact Us"><img src="../../images/UIDESIGNFIGMA/REALESTATE/Skyline%20Residences%20-%20Contact%20Us%20Page%20Replica.png" alt="Contact Us ui design" loading="lazy"></button><span class="thumb-name">Contact Us</span></div>
+        </div>
+      </div>
+
+      <!-- Stage 03 — Final design (PROJECTSFINAL) -->
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 03</span><h3 class="stage-title">Final design</h3><p class="stage-desc">The final screens as built: six pages plus the Inquire and Schedule a Tour modals.</p></div>
+        <div class="stage-row">
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image12.png" aria-label="Enlarge Home Hero"><img src="../../images/PROJECTSFINAL/REALESTATE/image12.png" alt="Home Hero final design" loading="lazy"></button><span class="thumb-name">Home Hero</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image3.png" aria-label="Enlarge Featured Units"><img src="../../images/PROJECTSFINAL/REALESTATE/image3.png" alt="Featured Units final design" loading="lazy"></button><span class="thumb-name">Featured Units</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image5.png" aria-label="Enlarge Amenities and Location"><img src="../../images/PROJECTSFINAL/REALESTATE/image5.png" alt="Amenities and Location final design" loading="lazy"></button><span class="thumb-name">Amenities &amp; Location</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image6.png" aria-label="Enlarge About Us"><img src="../../images/PROJECTSFINAL/REALESTATE/image6.png" alt="About Us final design" loading="lazy"></button><span class="thumb-name">About Us</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image7.png" aria-label="Enlarge Story and Values"><img src="../../images/PROJECTSFINAL/REALESTATE/image7.png" alt="Story and Values final design" loading="lazy"></button><span class="thumb-name">Story &amp; Values</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image1.png" aria-label="Enlarge Properties"><img src="../../images/PROJECTSFINAL/REALESTATE/image1.png" alt="Properties final design" loading="lazy"></button><span class="thumb-name">Properties</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image11.png" aria-label="Enlarge Unit Details"><img src="../../images/PROJECTSFINAL/REALESTATE/image11.png" alt="Unit Details final design" loading="lazy"></button><span class="thumb-name">Unit Details</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image8.png" aria-label="Enlarge Other Units"><img src="../../images/PROJECTSFINAL/REALESTATE/image8.png" alt="Other Units final design" loading="lazy"></button><span class="thumb-name">Other Units</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image14.png" aria-label="Enlarge Amenities Hero"><img src="../../images/PROJECTSFINAL/REALESTATE/image14.png" alt="Amenities Hero final design" loading="lazy"></button><span class="thumb-name">Amenities Hero</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image10.png" aria-label="Enlarge Amenities Grid"><img src="../../images/PROJECTSFINAL/REALESTATE/image10.png" alt="Amenities Grid final design" loading="lazy"></button><span class="thumb-name">Amenities Grid</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image13.png" aria-label="Enlarge Contact Us"><img src="../../images/PROJECTSFINAL/REALESTATE/image13.png" alt="Contact Us final design" loading="lazy"></button><span class="thumb-name">Contact Us</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image9.png" aria-label="Enlarge Inquire Modal"><img src="../../images/PROJECTSFINAL/REALESTATE/image9.png" alt="Inquire Modal final design" loading="lazy"></button><span class="thumb-name">Inquire Modal</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image2.png" aria-label="Enlarge Schedule a Tour Modal"><img src="../../images/PROJECTSFINAL/REALESTATE/image2.png" alt="Schedule a Tour Modal final design" loading="lazy"></button><span class="thumb-name">Schedule a Tour Modal</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/PROJECTSFINAL/REALESTATE/image4.png" aria-label="Enlarge Footer and CTA"><img src="../../images/PROJECTSFINAL/REALESTATE/image4.png" alt="Footer and CTA final design" loading="lazy"></button><span class="thumb-name">Footer &amp; CTA</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <p class="cta-label">Next Project</p>
+  <a href="../designs.html" class="cta-link">See more work →</a>
+  <p class="cta-desc">Explore other case studies and projects in the portfolio.</p>
+</section>
+
+<footer>
+  <p>© 2026 Kent John C. Domalaon · UI/UX Designer &amp; Frontend Developer</p>
+</footer>
+
+<div id="lb" aria-hidden="true"><span>×</span><img alt=""></div>
+<script src="realestate.js"></script>
+</body>
+</html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VetConnect — Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vetconnect.css">
+  <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'light')}catch(e){}</script>
+</head>
+<body>
+<canvas id="constellation-canvas"></canvas>
+
+<nav>
+  <a href="../../index.html" class="nav-logo">KJD.</a>
+  <ul class="nav-links">
+    <li><a href="../../index.html">Home</a></li>
+    <li><a href="../../about.html">About</a></li>
+    <li><a href="../designs.html">Designs</a></li>
+    <li><a href="../../PROJECTPAGES/projects.html">Projects</a></li>
+    <li><a href="../../contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="../designs.html" class="nav-back">← Back to Designs</a>
+    <button class="theme-btn" type="button" aria-label="Toggle light and dark mode"><span class="theme-icon">🌙</span><span class="theme-label">Dark</span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="hero">
+  <div class="hero-top">
+    <div>
+      <p class="eyebrow">Case Study · Mobile App · Pet Telehealth</p>
+      <h1 class="hero-title">Vet<span>Connect</span></h1>
+      <p class="hero-desc">A mobile app that connects pet parents with licensed vets for emergency triage, virtual consults, clinic bookings, and shared medical records, with a separate workspace for veterinary professionals.</p>
+    </div>
+    <div class="hero-phones">
+      <img src="../../images/UIDESIGNFIGMA/VETCONNECT/Login%20with%20Background.png" alt="Login screen">
+      <img src="../../images/UIDESIGNFIGMA/VETCONNECT/VetConnect%20Home.png" alt="Pet parent home screen">
+      <img src="../../images/UIDESIGNFIGMA/VETCONNECT/Doctor%20Dashboard%20%29.png" alt="Doctor dashboard screen">
+    </div>
+  </div>
+  <dl class="hero-meta">
+    <div><dt>Role</dt><dd>UI/UX Designer</dd></div>
+    <div><dt>Type</dt><dd>Mobile app<br>Pet telehealth</dd></div>
+    <div><dt>Tools</dt><dd>Figma</dd></div>
+    <div><dt>Focus</dt><dd>Emergency triage<br>Virtual consults</dd></div>
+  </dl>
+</header>
+
+<!-- 01 OVERVIEW -->
+<section class="section" id="overview">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">01</span><span class="sec-name">Overview</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Project Overview</h2>
+      <p class="lead"><strong>VetConnect</strong> brings the vet to the pet parent's phone. Owners can start an emergency consult, book a service or clinic visit, and keep their pet's records in one place, while vets manage their day, consults, and patients from the same app.</p>
+      <dl class="dl">
+        <div class="dl-row"><dt>Role</dt><dd>UI/UX Designer, working on research, user flows, wireframes, UI design, and the design system.</dd></div>
+        <div class="dl-row"><dt>Scope</dt><dd>Two role-based experiences in one app: Pet Parent and Veterinary Pro, with a shared login and community hub.</dd></div>
+        <div class="dl-row"><dt>Status</dt><dd>Design only. The final screens are complete in Figma and have not been coded yet.</dd></div>
+        <div class="dl-row"><dt>Goal</dt><dd>Help pet parents reach a vet quickly when something is wrong, and give vets a clear view of their schedule and patients.</dd></div>
+      </dl>
+      <p class="stack-line"><b>Platform</b>Mobile<i>/</i><b>Tool</b>Figma<i>/</i><b>Roles</b>2<i>/</i><b>Screens</b>10 key screens</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 CHALLENGE -->
+<section class="section" id="challenge">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">02</span><span class="sec-name">Challenge</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">The Challenge</h2>
+      <p class="quote">How might we help a worried pet parent reach the right vet within minutes, while giving that vet the context they need before the call even connects?</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">A</span><h3 class="item-title">Urgency</h3><p class="item-desc">When a pet is unwell, owners panic, and long forms or unclear next steps cost valuable time.</p></div>
+        <div class="item"><span class="item-num">B</span><h3 class="item-title">Missing context</h3><p class="item-desc">Vets often start a call without symptoms, history, or medications in front of them.</p></div>
+        <div class="item"><span class="item-num">C</span><h3 class="item-title">Two audiences</h3><p class="item-desc">Pet parents and vets need very different screens, but share the same pet records.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 THE PROBLEM -->
+<section class="section" id="problem">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">03</span><span class="sec-name">The Problem</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Understanding the Problem</h2>
+      <p class="lead">Getting vet care meant phone calls, waiting rooms, and scattered paperwork. <strong>Six gaps became design requirements.</strong></p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">No Fast Emergency Path</h3><p class="item-desc">Owners had no quick way to describe symptoms and reach a vet right away.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Unclear Booking</h3><p class="item-desc">Finding a service, a clinic, and an open time slot took several calls or apps.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">Records Scattered</h3><p class="item-desc">Medical history lived in clinic files, so each new vet started from zero.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">Packed Vet Schedules</h3><p class="item-desc">Vets juggled appointments, virtual consults, and walk-ins without one overview.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">No Community Support</h3><p class="item-desc">New pet owners had nowhere to ask questions or share tips with others.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Inconsistent Follow-up</h3><p class="item-desc">Treatment plans and next steps were easy to lose after a visit.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 UX RESEARCH -->
+<section class="section" id="research">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">04</span><span class="sec-name">UX Research</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">UX Research</h2>
+      <p class="lead">Research focused on two moments: a pet owner deciding whether something is urgent, and a vet preparing to take a consult.</p>
+      <div class="cols cols-2" style="margin-top:48px">
+        <div class="item"><span class="item-num">METHOD 01</span><h3 class="item-title">Competitor analysis</h3><p class="item-desc">Reviewed pet telehealth and clinic apps to see how they handle urgent care, booking, and records.</p></div>
+        <div class="item"><span class="item-num">METHOD 02</span><h3 class="item-title">User journey mapping</h3><p class="item-desc">Traced the path from noticing a symptom to a completed consult and follow-up for both roles.</p></div>
+      </div>
+      <p class="quote" style="margin-top:56px">In an emergency, every extra field is a delay. The app had to ask only what a vet needs, and nothing more.</p>
+
+      <h3 class="sub-title">Who we designed for</h3>
+      <div class="cols cols-2" style="margin-top:0">
+        <div class="persona">
+          <div class="persona-role">Pet Parent</div>
+          <h4 class="persona-name">Sarah Mitchell</h4>
+          <p class="persona-meta">31 · Owner of Luna, a golden retriever · High tech</p>
+          <p class="persona-desc">Wants fast answers when Luna is unwell and an easy way to keep her health history together.</p>
+          <ul class="plain-list">
+            <li>Panics when symptoms appear at night</li>
+            <li>Forgets past vaccines and medications</li>
+            <li>Wants booking without phone calls</li>
+          </ul>
+        </div>
+        <div class="persona">
+          <div class="persona-role">Veterinary Pro</div>
+          <h4 class="persona-name">Dr. Sarah Johnson</h4>
+          <p class="persona-meta">38 · Lead veterinarian · High tech</p>
+          <p class="persona-desc">Splits the day between clinic visits, virtual consults, and emergencies.</p>
+          <ul class="plain-list">
+            <li>Needs the pet's history before a call</li>
+            <li>Has no single view of the day's schedule</li>
+            <li>Writes follow-up notes by hand</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">What testing revealed</h3>
+      <div class="cols cols-2" style="margin-top:0">
+        <div>
+          <h4 class="list-head">Issues found</h4>
+          <ul class="plain-list">
+            <li>Owners were unsure if the emergency call button started a call right away</li>
+            <li>Typing symptoms was slow when stressed</li>
+            <li>Vets missed urgent cases mixed into the schedule</li>
+            <li>It was hard to tell the two roles apart at login</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="list-head">Improvements made</h4>
+          <ul class="plain-list">
+            <li>Added a note that the information is shared with the vet immediately</li>
+            <li>Added tappable Quick Symptom chips</li>
+            <li>Gave urgent appointments a red tag and card style</li>
+            <li>Added a Pet Parent and Veterinary Pro switch on the login screen</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 THE SOLUTION -->
+<section class="section" id="solution">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">05</span><span class="sec-name">The Solution</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">The Solution</h2>
+      <p class="lead">Six design decisions, each answering a gap from the research.</p>
+      <div class="cols cols-2">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Emergency Triage in Seconds</h3><p class="item-desc">Describe what happened, tap Quick Symptoms, and start an emergency call from one screen.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Guided Booking</h3><p class="item-desc">Pick a service, a date, and an available time, and see the estimated cost before booking.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">One Pet Medical Chart</h3><p class="item-desc">Weight, medications, records, and vet notes live in one chart both roles can read.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">A Day View for Vets</h3><p class="item-desc">Today's overview, schedule, and virtual consults sit on one dashboard with status tags.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Community Hub</h3><p class="item-desc">Forums, health tips, and stories help pet parents learn from each other.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Role-Based Navigation</h3><p class="item-desc">Each role gets its own bottom navigation, so only relevant tools are shown.</p></div>
+      </div>
+
+      <h3 class="sub-title">Two roles, one app</h3>
+      <p class="sub-note">Each role sees only what it needs, but both work from the same pet records.</p>
+      <div class="cols cols-2" style="margin-top:0">
+        <div class="item"><span class="item-num">ROLE 01</span><h4 class="item-title">Pet Parent</h4><p class="item-desc">Home, medical records, booking, emergency consult, community, and profile.</p></div>
+        <div class="item"><span class="item-num">ROLE 02</span><h4 class="item-title">Veterinary Pro</h4><p class="item-desc">Dashboard, appointment hub, consults, patient charts, and clinic settings.</p></div>
+      </div>
+
+      <h3 class="sub-title">Before and after</h3>
+      <div class="ba">
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">Emergency help meant searching for a clinic and phoning to explain the problem.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">One emergency screen with quick symptoms that is shared with the vet before the call connects.</p></div>
+        </div>
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">Vets opened a call without knowing the pet's age, weight, or medications.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">A pet chart with owner details, medications, and recent records beside the Start Consult button.</p></div>
+        </div>
+        <div class="ba-row">
+          <div><span class="ba-label before">Before</span><p class="ba-text">Appointments and urgent cases looked alike in a single list.</p></div>
+          <div><span class="ba-label after">After</span><p class="ba-text">Status tags and a red urgent style separate completed, in-progress, and emergency cases.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 DESIGN SYSTEM -->
+<section class="section" id="design-system">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">06</span><span class="sec-name">Design System</span></aside>
+    <div class="rv">
+      <h2 class="sec-title">Design System</h2>
+      <p class="lead">A calm, caring visual language with a clear signal for urgent actions.</p>
+      <div class="cols cols-3">
+        <div class="item"><span class="item-num">01</span><h3 class="item-title">Calm Teal</h3><p class="item-desc">Teal brings a clinical but friendly feel to navigation, headers, and active states.</p></div>
+        <div class="item"><span class="item-num">02</span><h3 class="item-title">Orange for Action</h3><p class="item-desc">Orange is reserved for the main action on a screen, like Login, Book, or Start Consult.</p></div>
+        <div class="item"><span class="item-num">03</span><h3 class="item-title">Pet Photography</h3><p class="item-desc">Real pet photos make records and consults feel personal, not clinical.</p></div>
+        <div class="item"><span class="item-num">04</span><h3 class="item-title">Status Tags</h3><p class="item-desc">Small colored tags show waiting, in-progress, confirmed, and urgent states.</p></div>
+        <div class="item"><span class="item-num">05</span><h3 class="item-title">Rounded Cards</h3><p class="item-desc">Soft white cards on a pale background keep dense health data easy to scan.</p></div>
+        <div class="item"><span class="item-num">06</span><h3 class="item-title">Role-Aware Navigation</h3><p class="item-desc">The bottom bar changes by role while keeping the same layout and icon style.</p></div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">Typography</div>
+        <div>
+          <div class="type-row"><span class="type-size-label">H1 · 28px Bold</span><span style="font-size:1.6rem;font-weight:800;letter-spacing:-.03em;">Hello, Sarah!</span></div>
+          <div class="type-row"><span class="type-size-label">H2 · 24px SemiBold</span><span style="font-size:1.25rem;font-weight:700;">Select Service</span></div>
+          <div class="type-row"><span class="type-size-label">H3 · 20px SemiBold</span><span style="font-size:1rem;font-weight:700;">Luna's Annual Visit</span></div>
+          <div class="type-row"><span class="type-size-label">Body · 16px</span><span style="font-size:.9rem;color:var(--ink-light);">Let's keep Luna happy and healthy.</span></div>
+          <div class="type-row"><span class="type-size-label">Caption · 12px</span><span style="font-size:.78rem;color:var(--ink-light);">Oct 24, 2025 · 10:30 AM</span></div>
+          <div class="type-row"><span class="type-size-label">Button · 14px</span><span style="font-size:.85rem;font-weight:700;">Start Emergency Call</span></div>
+        </div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">Color Palette</div>
+        <div class="swatches">
+          <div><div class="swatch-color" style="background:#008378"></div><div class="swatch-name">Teal</div><div class="swatch-hex">#008378</div></div>
+          <div><div class="swatch-color" style="background:#0B2F2B"></div><div class="swatch-name">Deep Teal</div><div class="swatch-hex">#0B2F2B</div></div>
+          <div><div class="swatch-color" style="background:#FD7E28"></div><div class="swatch-name">Orange</div><div class="swatch-hex">#FD7E28</div></div>
+          <div><div class="swatch-color" style="background:#F8F9FF;border:1px solid #e0e0e0"></div><div class="swatch-name">Mist</div><div class="swatch-hex">#F8F9FF</div></div>
+          <div><div class="swatch-color" style="background:#FFFFFF;border:1px solid #e0e0e0"></div><div class="swatch-name">White</div><div class="swatch-hex">#FFFFFF</div></div>
+          <div><div class="swatch-color" style="background:#10211F"></div><div class="swatch-name">Text</div><div class="swatch-hex">#10211F</div></div>
+          <div><div class="swatch-color" style="background:#22C55E"></div><div class="swatch-name">Success</div><div class="swatch-hex">#22C55E</div></div>
+          <div><div class="swatch-color" style="background:#EF4444"></div><div class="swatch-name">Urgent</div><div class="swatch-hex">#EF4444</div></div>
+        </div>
+      </div>
+
+      <div class="ds-block">
+        <div class="ds-label">UI Components</div>
+        <div class="comp-row">
+          <div style="padding:12px 28px;background:#FD7E28;color:#fff;font-weight:700;border-radius:999px">Login</div>
+          <div style="padding:12px 28px;background:#008378;color:#fff;font-weight:700;border-radius:999px">Join Now</div>
+          <div style="padding:10px 26px;border:2px solid #008378;color:#008378;font-weight:700;border-radius:999px">New Consult</div>
+          <div style="padding:6px 14px;background:rgba(34,197,94,.16);color:#15803D;font-size:.75rem;font-weight:700;border-radius:999px;border:1px solid rgba(34,197,94,.4)">Confirmed</div>
+          <div style="padding:6px 14px;background:rgba(239,68,68,.14);color:#B91C1C;font-size:.75rem;font-weight:700;border-radius:999px;border:1px solid rgba(239,68,68,.4)">Urgent</div>
+          <div style="width:100%;max-width:280px;padding:10px 2px;border-radius:0;border-bottom:1.5px solid var(--line-strong);color:var(--ink-light)">Search clinics, vets, or services…</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 PROCESS -->
+<section class="section wide" id="process">
+  <div class="sec-grid">
+    <aside class="sec-side"><span class="sec-num">07</span><span class="sec-name">Process</span></aside>
+    <div>
+      <div class="rv">
+        <h2 class="sec-title">From Wireframe to Final Design</h2>
+        <p class="lead">Each wireframe became one final screen with the layout unchanged. Click any screen to enlarge.</p>
+      </div>
+
+      <!-- Stage 01 — Wireframe -->
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 01</span><h3 class="stage-title">Wireframe</h3><p class="stage-desc">Layout and hierarchy only: ten key screens across the pet parent and veterinary pro flows.</p></div>
+        <div class="stage-row">
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Login%20%28Wireframe%29.png" aria-label="Enlarge Login"><img src="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Login%20%28Wireframe%29.png" alt="Login wireframe" loading="lazy"></button><span class="thumb-name">Login</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Pet%20Parent%20Home%20%28Wireframe%29.png" aria-label="Enlarge Pet Parent Home"><img src="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Pet%20Parent%20Home%20%28Wireframe%29.png" alt="Pet Parent Home wireframe" loading="lazy"></button><span class="thumb-name">Pet Parent Home</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Book%20Service%20%26%20Clinic%20%28Wireframe%29.png" aria-label="Enlarge Book Service and Clinic"><img src="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Book%20Service%20%26%20Clinic%20%28Wireframe%29.png" alt="Book Service and Clinic wireframe" loading="lazy"></button><span class="thumb-name">Book Service &amp; Clinic</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Emergency%20Triage%20%28Wireframe%29.png" aria-label="Enlarge Emergency Triage"><img src="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Emergency%20Triage%20%28Wireframe%29.png" alt="Emergency Triage wireframe" loading="lazy"></button><span class="thumb-name">Emergency Triage</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Community%20Hub%20%28Wireframe%29.png" aria-label="Enlarge Community Hub"><img src="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Community%20Hub%20%28Wireframe%29.png" alt="Community Hub wireframe" loading="lazy"></button><span class="thumb-name">Community Hub</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Consults%20%28Wireframe%29.png" aria-label="Enlarge Consults"><img src="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Consults%20%28Wireframe%29.png" alt="Consults wireframe" loading="lazy"></button><span class="thumb-name">Consults</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Doctor%20Dashboard%20%28Wireframe%29.png" aria-label="Enlarge Doctor Dashboard"><img src="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Doctor%20Dashboard%20%28Wireframe%29.png" alt="Doctor Dashboard wireframe" loading="lazy"></button><span class="thumb-name">Doctor Dashboard</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Doctor%20Appointment%20Hub%20%28Wireframe%29.png" aria-label="Enlarge Doctor Appointment Hub"><img src="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Doctor%20Appointment%20Hub%20%28Wireframe%29.png" alt="Doctor Appointment Hub wireframe" loading="lazy"></button><span class="thumb-name">Doctor Appointment Hub</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Pet%20Medical%20Chart%20%28Wireframe%29.png" aria-label="Enlarge Pet Medical Chart"><img src="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Pet%20Medical%20Chart%20%28Wireframe%29.png" alt="Pet Medical Chart wireframe" loading="lazy"></button><span class="thumb-name">Pet Medical Chart</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Doctor%20Profile%20%26%20Settings%20%28Wireframe%29.png" aria-label="Enlarge Doctor Profile and Settings"><img src="../../images/WIREFRAME/VETCONNECT/VetConnect%20%E2%80%94%20Doctor%20Profile%20%26%20Settings%20%28Wireframe%29.png" alt="Doctor Profile and Settings wireframe" loading="lazy"></button><span class="thumb-name">Doctor Profile &amp; Settings</span></div>
+        </div>
+      </div>
+
+      <!-- Stage 02 — Final design -->
+      <div class="stage">
+        <div class="stage-head"><span class="stage-num">Stage 02</span><h3 class="stage-title">Final design</h3><p class="stage-desc">The same ten screens in full color, with pet photography, role-based navigation, and status tags.</p></div>
+        <div class="stage-row">
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/VETCONNECT/Login%20with%20Background.png" aria-label="Enlarge Login"><img src="../../images/UIDESIGNFIGMA/VETCONNECT/Login%20with%20Background.png" alt="Login final design" loading="lazy"></button><span class="thumb-name">Login</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/VETCONNECT/VetConnect%20Home.png" aria-label="Enlarge Pet Parent Home"><img src="../../images/UIDESIGNFIGMA/VETCONNECT/VetConnect%20Home.png" alt="Pet Parent Home final design" loading="lazy"></button><span class="thumb-name">Pet Parent Home</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/VETCONNECT/Book%20Now_%20Select%20Service%20%26%20Clinic.png" aria-label="Enlarge Book Service and Clinic"><img src="../../images/UIDESIGNFIGMA/VETCONNECT/Book%20Now_%20Select%20Service%20%26%20Clinic.png" alt="Book Service and Clinic final design" loading="lazy"></button><span class="thumb-name">Book Service &amp; Clinic</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/VETCONNECT/1.%20Emergency_%20Triage%20%26%20Symptoms.png" aria-label="Enlarge Emergency Triage"><img src="../../images/UIDESIGNFIGMA/VETCONNECT/1.%20Emergency_%20Triage%20%26%20Symptoms.png" alt="Emergency Triage final design" loading="lazy"></button><span class="thumb-name">Emergency Triage</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/VETCONNECT/Pet%20Community%20Hub.png" aria-label="Enlarge Community Hub"><img src="../../images/UIDESIGNFIGMA/VETCONNECT/Pet%20Community%20Hub.png" alt="Community Hub final design" loading="lazy"></button><span class="thumb-name">Community Hub</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/VETCONNECT/Consults_.png" aria-label="Enlarge Consults"><img src="../../images/UIDESIGNFIGMA/VETCONNECT/Consults_.png" alt="Consults final design" loading="lazy"></button><span class="thumb-name">Consults</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/VETCONNECT/Doctor%20Dashboard%20%29.png" aria-label="Enlarge Doctor Dashboard"><img src="../../images/UIDESIGNFIGMA/VETCONNECT/Doctor%20Dashboard%20%29.png" alt="Doctor Dashboard final design" loading="lazy"></button><span class="thumb-name">Doctor Dashboard</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/VETCONNECT/Doctor%27s%20Appointment%20Hub.png" aria-label="Enlarge Doctor Appointment Hub"><img src="../../images/UIDESIGNFIGMA/VETCONNECT/Doctor%27s%20Appointment%20Hub.png" alt="Doctor Appointment Hub final design" loading="lazy"></button><span class="thumb-name">Doctor Appointment Hub</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/VETCONNECT/Luna%27s%20Medical%20Chart%20%28Refined%29.png" aria-label="Enlarge Pet Medical Chart"><img src="../../images/UIDESIGNFIGMA/VETCONNECT/Luna%27s%20Medical%20Chart%20%28Refined%29.png" alt="Pet Medical Chart final design" loading="lazy"></button><span class="thumb-name">Pet Medical Chart</span></div>
+          <div class="thumb-wrap"><button class="thumb" data-full="../../images/UIDESIGNFIGMA/VETCONNECT/Doctor%20Profile%20%26%20Settings.png" aria-label="Enlarge Doctor Profile and Settings"><img src="../../images/UIDESIGNFIGMA/VETCONNECT/Doctor%20Profile%20%26%20Settings.png" alt="Doctor Profile and Settings final design" loading="lazy"></button><span class="thumb-name">Doctor Profile &amp; Settings</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <p class="cta-label">Next Project</p>
+  <a href="../designs.html" class="cta-link">See more work →</a>
+  <p class="cta-desc">Explore other case studies and projects in the portfolio.</p>
+</section>
+
+<footer>
+  <p>© 2026 Kent John C. Domalaon · UI/UX Designer &amp; Frontend Developer</p>
+</footer>
+
+<div id="lb" aria-hidden="true"><span>×</span><img alt=""></div>
+<script src="vetconnect.js"></script>
+</body>
+</html>
