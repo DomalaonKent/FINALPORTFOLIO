@@ -54,10 +54,7 @@
     <li><a href="projects.html" class="active">Projects</a></li>
     <li><a href="../contact.html">Contact</a></li>
   </ul>
-  <button class="theme-btn" onclick="toggleTheme()">
-    <span class="theme-icon">🌙</span>
-    <span class="theme-label">Dark</span>
-  </button>
+  <button class="theme-btn" onclick="toggleTheme()" aria-label="Toggle light and dark mode"></button>
 </nav>
 
 <div class="container">
@@ -123,8 +120,6 @@
     updateThemeBtn(next);
   }
   function updateThemeBtn(theme) {
-    document.querySelector('.theme-icon').textContent = theme === 'dark' ? '☀️' : '🌙';
-    document.querySelector('.theme-label').textContent = theme === 'dark' ? 'Light' : 'Dark';
   }
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });

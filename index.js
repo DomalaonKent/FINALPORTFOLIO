@@ -94,8 +94,6 @@ function toggleTheme() {
 }
 
 function updateThemeBtn(theme) {
-  document.querySelector('.theme-icon').textContent = theme === 'dark' ? '☀️' : '🌙';
-  document.querySelector('.theme-label').textContent = theme === 'dark' ? 'Light' : 'Dark';
 }
 
 const observer = new IntersectionObserver((entries) => {

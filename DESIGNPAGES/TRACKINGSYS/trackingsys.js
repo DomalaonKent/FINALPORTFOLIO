@@ -79,8 +79,6 @@
   function apply(t) {
     root.setAttribute('data-theme', t);
     if (btn) {
-      btn.querySelector('.theme-icon').textContent = t === 'dark' ? '☀️' : '🌙';
-      btn.querySelector('.theme-label').textContent = t === 'dark' ? 'Light' : 'Dark';
     }
   }
   var saved = 'light';
